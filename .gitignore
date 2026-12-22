@@ -1,0 +1,9 @@
+.idea
+tags
+*.pyc
+log/
+
+# Replication: trained model weights are large (~6 MB each, ~250 MB total); keep only logs, configs and analysis
+results/**/model.mat
+results/**/model.nns
+*.zip

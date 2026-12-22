@@ -1,0 +1,464 @@
+2026-12-22 00:32:06.705895: I tensorflow/stream_executor/platform/default/dso_loader.cc:50] Successfully opened dynamic library libcudart.so.12
+WARNING:tensorflow:Deprecation warnings have been disabled. Set TF_ENABLE_DEPRECATION_WARNINGS=1 to re-enable them.
+WARNING:tensorflow:TensorFlow will not use sklearn by default. This improves performance in some cases. To enable sklearn export the environment variable  TF_ALLOW_IOLIBS=1.
+WARNING:tensorflow:TensorFlow will not use Dask by default. This improves performance in some cases. To enable Dask export the environment variable  TF_ALLOW_IOLIBS=1.
+WARNING:tensorflow:TensorFlow will not use Pandas by default. This improves performance in some cases. To enable Pandas export the environment variable  TF_ALLOW_IOLIBS=1.
+WARNING:tensorflow:From /usr/local/lib/python3.8/dist-packages/gpflow/session_manager.py:31: The name tf.Session is deprecated. Please use tf.compat.v1.Session instead.
+
+WARNING:tensorflow:From /usr/local/lib/python3.8/dist-packages/gpflow/session_manager.py:31: The name tf.Session is deprecated. Please use tf.compat.v1.Session instead.
+
+WARNING:tensorflow:From /usr/local/lib/python3.8/dist-packages/gpflow/misc.py:27: The name tf.GraphKeys is deprecated. Please use tf.compat.v1.GraphKeys instead.
+
+WARNING:tensorflow:From /usr/local/lib/python3.8/dist-packages/gpflow/misc.py:27: The name tf.GraphKeys is deprecated. Please use tf.compat.v1.GraphKeys instead.
+
+WARNING:tensorflow:From /usr/local/lib/python3.8/dist-packages/gpflow/training/tensorflow_optimizer.py:169: The name tf.train.AdadeltaOptimizer is deprecated. Please use tf.compat.v1.train.AdadeltaOptimizer instead.
+
+WARNING:tensorflow:From /usr/local/lib/python3.8/dist-packages/gpflow/training/tensorflow_optimizer.py:169: The name tf.train.AdadeltaOptimizer is deprecated. Please use tf.compat.v1.train.AdadeltaOptimizer instead.
+
+WARNING:tensorflow:From /usr/local/lib/python3.8/dist-packages/gpflow/training/tensorflow_optimizer.py:156: The name tf.train.Optimizer is deprecated. Please use tf.compat.v1.train.Optimizer instead.
+
+WARNING:tensorflow:From /usr/local/lib/python3.8/dist-packages/gpflow/training/tensorflow_optimizer.py:156: The name tf.train.Optimizer is deprecated. Please use tf.compat.v1.train.Optimizer instead.
+
+WARNING:tensorflow:From /usr/local/lib/python3.8/dist-packages/gpflow/training/tensorflow_optimizer.py:169: The name tf.train.AdagradDAOptimizer is deprecated. Please use tf.compat.v1.train.AdagradDAOptimizer instead.
+
+WARNING:tensorflow:From /usr/local/lib/python3.8/dist-packages/gpflow/training/tensorflow_optimizer.py:169: The name tf.train.AdagradDAOptimizer is deprecated. Please use tf.compat.v1.train.AdagradDAOptimizer instead.
+
+WARNING:tensorflow:From /usr/local/lib/python3.8/dist-packages/gpflow/training/tensorflow_optimizer.py:169: The name tf.train.AdagradOptimizer is deprecated. Please use tf.compat.v1.train.AdagradOptimizer instead.
+
+WARNING:tensorflow:From /usr/local/lib/python3.8/dist-packages/gpflow/training/tensorflow_optimizer.py:169: The name tf.train.AdagradOptimizer is deprecated. Please use tf.compat.v1.train.AdagradOptimizer instead.
+
+WARNING:tensorflow:From /usr/local/lib/python3.8/dist-packages/gpflow/training/tensorflow_optimizer.py:169: The name tf.train.AdamOptimizer is deprecated. Please use tf.compat.v1.train.AdamOptimizer instead.
+
+WARNING:tensorflow:From /usr/local/lib/python3.8/dist-packages/gpflow/training/tensorflow_optimizer.py:169: The name tf.train.AdamOptimizer is deprecated. Please use tf.compat.v1.train.AdamOptimizer instead.
+
+WARNING:tensorflow:From /usr/local/lib/python3.8/dist-packages/gpflow/training/tensorflow_optimizer.py:169: The name tf.train.FtrlOptimizer is deprecated. Please use tf.compat.v1.train.FtrlOptimizer instead.
+
+WARNING:tensorflow:From /usr/local/lib/python3.8/dist-packages/gpflow/training/tensorflow_optimizer.py:169: The name tf.train.FtrlOptimizer is deprecated. Please use tf.compat.v1.train.FtrlOptimizer instead.
+
+WARNING:tensorflow:From /usr/local/lib/python3.8/dist-packages/gpflow/training/tensorflow_optimizer.py:169: The name tf.train.GradientDescentOptimizer is deprecated. Please use tf.compat.v1.train.GradientDescentOptimizer instead.
+
+WARNING:tensorflow:From /usr/local/lib/python3.8/dist-packages/gpflow/training/tensorflow_optimizer.py:169: The name tf.train.GradientDescentOptimizer is deprecated. Please use tf.compat.v1.train.GradientDescentOptimizer instead.
+
+WARNING:tensorflow:From /usr/local/lib/python3.8/dist-packages/gpflow/training/tensorflow_optimizer.py:169: The name tf.train.MomentumOptimizer is deprecated. Please use tf.compat.v1.train.MomentumOptimizer instead.
+
+WARNING:tensorflow:From /usr/local/lib/python3.8/dist-packages/gpflow/training/tensorflow_optimizer.py:169: The name tf.train.MomentumOptimizer is deprecated. Please use tf.compat.v1.train.MomentumOptimizer instead.
+
+WARNING:tensorflow:From /usr/local/lib/python3.8/dist-packages/gpflow/training/tensorflow_optimizer.py:169: The name tf.train.ProximalAdagradOptimizer is deprecated. Please use tf.compat.v1.train.ProximalAdagradOptimizer instead.
+
+WARNING:tensorflow:From /usr/local/lib/python3.8/dist-packages/gpflow/training/tensorflow_optimizer.py:169: The name tf.train.ProximalAdagradOptimizer is deprecated. Please use tf.compat.v1.train.ProximalAdagradOptimizer instead.
+
+WARNING:tensorflow:From /usr/local/lib/python3.8/dist-packages/gpflow/training/tensorflow_optimizer.py:169: The name tf.train.ProximalGradientDescentOptimizer is deprecated. Please use tf.compat.v1.train.ProximalGradientDescentOptimizer instead.
+
+WARNING:tensorflow:From /usr/local/lib/python3.8/dist-packages/gpflow/training/tensorflow_optimizer.py:169: The name tf.train.ProximalGradientDescentOptimizer is deprecated. Please use tf.compat.v1.train.ProximalGradientDescentOptimizer instead.
+
+WARNING:tensorflow:From /usr/local/lib/python3.8/dist-packages/gpflow/training/tensorflow_optimizer.py:169: The name tf.train.RMSPropOptimizer is deprecated. Please use tf.compat.v1.train.RMSPropOptimizer instead.
+
+WARNING:tensorflow:From /usr/local/lib/python3.8/dist-packages/gpflow/training/tensorflow_optimizer.py:169: The name tf.train.RMSPropOptimizer is deprecated. Please use tf.compat.v1.train.RMSPropOptimizer instead.
+
+WARNING:tensorflow:From /usr/local/lib/python3.8/dist-packages/gpflow/saver/coders.py:80: The name tf.data.Iterator is deprecated. Please use tf.compat.v1.data.Iterator instead.
+
+WARNING:tensorflow:From /usr/local/lib/python3.8/dist-packages/gpflow/saver/coders.py:80: The name tf.data.Iterator is deprecated. Please use tf.compat.v1.data.Iterator instead.
+
+WARNING:tensorflow:From scripts/mbexp.py:26: The name tf.set_random_seed is deprecated. Please use tf.compat.v1.set_random_seed instead.
+
+WARNING:tensorflow:From scripts/mbexp.py:26: The name tf.set_random_seed is deprecated. Please use tf.compat.v1.set_random_seed instead.
+
+/usr/local/lib/python3.8/dist-packages/gym/envs/registration.py:17: PkgResourcesDeprecationWarning: Parameters to load are deprecated.  Call .resolve and .require separately.
+  result = entry_point.load(False)
+WARNING:tensorflow:From /root/handful-of-trials/dmbrl/config/cartpole.py:28: The name tf.ConfigProto is deprecated. Please use tf.compat.v1.ConfigProto instead.
+
+WARNING:tensorflow:From /root/handful-of-trials/dmbrl/config/cartpole.py:28: The name tf.ConfigProto is deprecated. Please use tf.compat.v1.ConfigProto instead.
+
+2026-12-22 00:32:09.121659: I tensorflow/core/platform/profile_utils/cpu_utils.cc:109] CPU Frequency: 3095995000 Hz
+2026-12-22 00:32:09.125193: I tensorflow/compiler/xla/service/service.cc:168] XLA service 0x1fd18c50 initialized for platform Host (this does not guarantee that XLA will be used). Devices:
+2026-12-22 00:32:09.125422: I tensorflow/compiler/xla/service/service.cc:176]   StreamExecutor device (0): Host, Default Version
+2026-12-22 00:32:09.128062: I tensorflow/stream_executor/platform/default/dso_loader.cc:50] Successfully opened dynamic library libcuda.so.1
+2026-12-22 00:32:09.491925: E tensorflow/stream_executor/cuda/cuda_gpu_executor.cc:1068] could not open file to read NUMA node: /sys/bus/pci/devices/0000:55:00.0/numa_node
+Your kernel may have been built without NUMA support.
+2026-12-22 00:32:09.492429: I tensorflow/compiler/xla/service/service.cc:168] XLA service 0x1f6ce190 initialized for platform CUDA (this does not guarantee that XLA will be used). Devices:
+2026-12-22 00:32:09.492652: I tensorflow/compiler/xla/service/service.cc:176]   StreamExecutor device (0): NVIDIA RTX 4500 Ada Generation, Compute Capability 8.9
+2026-12-22 00:32:09.493835: E tensorflow/stream_executor/cuda/cuda_gpu_executor.cc:1068] could not open file to read NUMA node: /sys/bus/pci/devices/0000:55:00.0/numa_node
+Your kernel may have been built without NUMA support.
+2026-12-22 00:32:09.494078: I tensorflow/core/common_runtime/gpu/gpu_device.cc:1674] Found device 0 with properties: 
+name: NVIDIA RTX 4500 Ada Generation major: 8 minor: 9 memoryClockRate(GHz): 2.58
+pciBusID: 0000:55:00.0
+2026-12-22 00:32:09.494316: I tensorflow/stream_executor/platform/default/dso_loader.cc:50] Successfully opened dynamic library libcudart.so.12
+2026-12-22 00:32:09.515052: I tensorflow/stream_executor/platform/default/dso_loader.cc:50] Successfully opened dynamic library libcublas.so.12
+2026-12-22 00:32:09.517523: I tensorflow/stream_executor/platform/default/dso_loader.cc:50] Successfully opened dynamic library libcufft.so.11
+2026-12-22 00:32:09.518127: I tensorflow/stream_executor/platform/default/dso_loader.cc:50] Successfully opened dynamic library libcurand.so.10
+2026-12-22 00:32:09.521269: I tensorflow/stream_executor/platform/default/dso_loader.cc:50] Successfully opened dynamic library libcusolver.so.11
+2026-12-22 00:32:09.522366: I tensorflow/stream_executor/platform/default/dso_loader.cc:50] Successfully opened dynamic library libcusparse.so.12
+2026-12-22 00:32:09.522810: I tensorflow/stream_executor/platform/default/dso_loader.cc:50] Successfully opened dynamic library libcudnn.so.8
+2026-12-22 00:32:09.523993: E tensorflow/stream_executor/cuda/cuda_gpu_executor.cc:1068] could not open file to read NUMA node: /sys/bus/pci/devices/0000:55:00.0/numa_node
+Your kernel may have been built without NUMA support.
+2026-12-22 00:32:09.525241: E tensorflow/stream_executor/cuda/cuda_gpu_executor.cc:1068] could not open file to read NUMA node: /sys/bus/pci/devices/0000:55:00.0/numa_node
+Your kernel may have been built without NUMA support.
+2026-12-22 00:32:09.525393: I tensorflow/core/common_runtime/gpu/gpu_device.cc:1802] Adding visible gpu devices: 0
+2026-12-22 00:32:09.525527: I tensorflow/stream_executor/platform/default/dso_loader.cc:50] Successfully opened dynamic library libcudart.so.12
+2026-12-22 00:32:09.544147: I tensorflow/core/common_runtime/gpu/gpu_device.cc:1214] Device interconnect StreamExecutor with strength 1 edge matrix:
+2026-12-22 00:32:09.544367: I tensorflow/core/common_runtime/gpu/gpu_device.cc:1220]      0 
+2026-12-22 00:32:09.544562: I tensorflow/core/common_runtime/gpu/gpu_device.cc:1233] 0:   N 
+2026-12-22 00:32:09.546318: E tensorflow/stream_executor/cuda/cuda_gpu_executor.cc:1068] could not open file to read NUMA node: /sys/bus/pci/devices/0000:55:00.0/numa_node
+Your kernel may have been built without NUMA support.
+2026-12-22 00:32:09.546496: I tensorflow/core/common_runtime/gpu/gpu_device.cc:1443] Could not identify NUMA node of platform GPU id 0, defaulting to 0.  Your kernel may not have been built with NUMA support.
+2026-12-22 00:32:09.547570: E tensorflow/stream_executor/cuda/cuda_gpu_executor.cc:1068] could not open file to read NUMA node: /sys/bus/pci/devices/0000:55:00.0/numa_node
+Your kernel may have been built without NUMA support.
+2026-12-22 00:32:09.547840: I tensorflow/core/common_runtime/gpu/gpu_device.cc:1359] Created TensorFlow device (/job:localhost/replica:0/task:0/device:GPU:0 with 21433 MB memory) -> physical GPU (device: 0, name: NVIDIA RTX 4500 Ada Generation, pci bus id: 0000:55:00.0, compute capability: 8.9)
+WARNING:tensorflow:From /root/handful-of-trials/dmbrl/modeling/models/BNN.py:157: The name tf.variable_scope is deprecated. Please use tf.compat.v1.variable_scope instead.
+
+WARNING:tensorflow:From /root/handful-of-trials/dmbrl/modeling/models/BNN.py:157: The name tf.variable_scope is deprecated. Please use tf.compat.v1.variable_scope instead.
+
+WARNING:tensorflow:From /root/handful-of-trials/dmbrl/modeling/utils/TensorStandardScaler.py:22: The name tf.get_variable is deprecated. Please use tf.compat.v1.get_variable instead.
+
+WARNING:tensorflow:From /root/handful-of-trials/dmbrl/modeling/utils/TensorStandardScaler.py:22: The name tf.get_variable is deprecated. Please use tf.compat.v1.get_variable instead.
+
+WARNING:tensorflow:From /root/handful-of-trials/dmbrl/modeling/models/BNN.py:174: The name tf.placeholder is deprecated. Please use tf.compat.v1.placeholder instead.
+
+WARNING:tensorflow:From /root/handful-of-trials/dmbrl/modeling/models/BNN.py:174: The name tf.placeholder is deprecated. Please use tf.compat.v1.placeholder instead.
+
+WARNING:tensorflow:From /root/handful-of-trials/dmbrl/modeling/models/BNN.py:188: The name tf.variables_initializer is deprecated. Please use tf.compat.v1.variables_initializer instead.
+
+WARNING:tensorflow:From /root/handful-of-trials/dmbrl/modeling/models/BNN.py:188: The name tf.variables_initializer is deprecated. Please use tf.compat.v1.variables_initializer instead.
+
+WARNING:tensorflow:From /root/handful-of-trials/dmbrl/controllers/MPC.py:340: The name tf.random_normal is deprecated. Please use tf.random.normal instead.
+
+WARNING:tensorflow:From /root/handful-of-trials/dmbrl/controllers/MPC.py:340: The name tf.random_normal is deprecated. Please use tf.random.normal instead.
+
+WARNING:tensorflow:From /root/handful-of-trials/dmbrl/controllers/MPC.py:299: The name tf.is_nan is deprecated. Please use tf.math.is_nan instead.
+
+WARNING:tensorflow:From /root/handful-of-trials/dmbrl/controllers/MPC.py:299: The name tf.is_nan is deprecated. Please use tf.math.is_nan instead.
+
+WARNING:tensorflow:From /root/handful-of-trials/dmbrl/misc/optimizers/cem.py:76: The name tf.truncated_normal is deprecated. Please use tf.random.truncated_normal instead.
+
+WARNING:tensorflow:From /root/handful-of-trials/dmbrl/misc/optimizers/cem.py:76: The name tf.truncated_normal is deprecated. Please use tf.random.truncated_normal instead.
+
+{'ctrl_cfg': {'env': <dmbrl.env.cartpole.CartpoleEnv object at 0x7f4a92e8c880>,
+              'opt_cfg': {'ac_cost_fn': <function CartpoleConfigModule.ac_cost_fn at 0x7f4a92e898b0>,
+                          'cfg': {'alpha': 0.1,
+                                  'max_iters': 5,
+                                  'num_elites': 40,
+                                  'popsize': 400},
+                          'mode': 'CEM',
+                          'obs_cost_fn': <function CartpoleConfigModule.obs_cost_fn at 0x7f4a92e89820>,
+                          'plan_hor': 25},
+              'prop_cfg': {'mode': 'DS',
+                           'model_init_cfg': {'model_class': <class 'dmbrl.modeling.models.BNN.BNN'>,
+                                              'model_constructor': <bound method CartpoleConfigModule.nn_constructor of <cartpole.CartpoleConfigModule object at 0x7f4a92e8c850>>,
+                                              'num_nets': 1},
+                           'model_train_cfg': {'epochs': 5},
+                           'npart': 20,
+                           'obs_postproc': <function CartpoleConfigModule.obs_postproc at 0x7f4a92e89670>,
+                           'obs_preproc': <function CartpoleConfigModule.obs_preproc at 0x7f4a92e89700>,
+                           'targ_proc': <function CartpoleConfigModule.targ_proc at 0x7f4a92e89790>}},
+ 'exp_cfg': {'exp_cfg': {'nrollouts_per_iter': 1, 'ntrain_iters': 50},
+             'log_cfg': {'logdir': 'results/noise/P/seed1'},
+             'sim_cfg': {'env': <dmbrl.env.cartpole.CartpoleEnv object at 0x7f4a92e8c880>,
+                         'noise_std': 0.6,
+                         'stochastic': True,
+                         'task_hor': 200}}}
+Created a neural network with variance predictions.
+Created an MPC controller, prop mode DS, 20 particles. 
+Trajectory prediction logging is disabled.
+Average action selection time:  8.18014144897461e-06
+Rollout length:  200
+Network training:   0%|          | 0/5 [00:00<?, ?epoch(s)/s]2026-12-22 00:32:10.283793: I tensorflow/stream_executor/platform/default/dso_loader.cc:50] Successfully opened dynamic library libcublas.so.12
+Network training:   0%|          | 0/5 [00:00<?, ?epoch(s)/s, Training loss(es)=[0.20801532]]Network training:  20%|██        | 1/5 [00:00<00:01,  3.00epoch(s)/s, Training loss(es)=[0.20801532]]Network training:  20%|██        | 1/5 [00:00<00:01,  3.00epoch(s)/s, Training loss(es)=[0.18958914]]Network training:  20%|██        | 1/5 [00:00<00:01,  3.00epoch(s)/s, Training loss(es)=[0.16339198]]Network training:  60%|██████    | 3/5 [00:00<00:00,  7.19epoch(s)/s, Training loss(es)=[0.16339198]]Network training:  60%|██████    | 3/5 [00:00<00:00,  7.19epoch(s)/s, Training loss(es)=[0.20277281]]Network training:  60%|██████    | 3/5 [00:00<00:00,  7.19epoch(s)/s, Training loss(es)=[0.23068276]]Network training: 100%|██████████| 5/5 [00:00<00:00,  8.94epoch(s)/s, Training loss(es)=[0.23068276]]Network training: 100%|██████████| 5/5 [00:00<00:00,  7.71epoch(s)/s, Training loss(es)=[0.23068276]]
+####################################################################
+Starting training iteration 1.
+Average action selection time:  0.23492180943489074
+Rollout length:  200
+Rewards obtained: [-0.48724850806757464]
+Network training:   0%|          | 0/5 [00:00<?, ?epoch(s)/s]Network training:   0%|          | 0/5 [00:00<?, ?epoch(s)/s, Training loss(es)=[0.14569052]]Network training:  20%|██        | 1/5 [00:00<00:00,  8.67epoch(s)/s, Training loss(es)=[0.14569052]]Network training:  20%|██        | 1/5 [00:00<00:00,  8.67epoch(s)/s, Training loss(es)=[0.11696672]]Network training:  40%|████      | 2/5 [00:00<00:00,  7.27epoch(s)/s, Training loss(es)=[0.11696672]]Network training:  40%|████      | 2/5 [00:00<00:00,  7.27epoch(s)/s, Training loss(es)=[0.12921895]]Network training:  60%|██████    | 3/5 [00:00<00:00,  6.70epoch(s)/s, Training loss(es)=[0.12921895]]Network training:  60%|██████    | 3/5 [00:00<00:00,  6.70epoch(s)/s, Training loss(es)=[0.11276232]]Network training:  80%|████████  | 4/5 [00:00<00:00,  6.96epoch(s)/s, Training loss(es)=[0.11276232]]Network training:  80%|████████  | 4/5 [00:00<00:00,  6.96epoch(s)/s, Training loss(es)=[0.10629641]]Network training: 100%|██████████| 5/5 [00:00<00:00,  6.87epoch(s)/s, Training loss(es)=[0.10629641]]Network training: 100%|██████████| 5/5 [00:00<00:00,  6.98epoch(s)/s, Training loss(es)=[0.10629641]]
+####################################################################
+Starting training iteration 2.
+Average action selection time:  0.23909878373146057
+Rollout length:  200
+Rewards obtained: [-0.9156549553988139]
+Network training:   0%|          | 0/5 [00:00<?, ?epoch(s)/s]Network training:   0%|          | 0/5 [00:00<?, ?epoch(s)/s, Training loss(es)=[0.08412515]]Network training:  20%|██        | 1/5 [00:00<00:00,  5.21epoch(s)/s, Training loss(es)=[0.08412515]]Network training:  20%|██        | 1/5 [00:00<00:00,  5.21epoch(s)/s, Training loss(es)=[0.08238924]]Network training:  40%|████      | 2/5 [00:00<00:00,  5.83epoch(s)/s, Training loss(es)=[0.08238924]]Network training:  40%|████      | 2/5 [00:00<00:00,  5.83epoch(s)/s, Training loss(es)=[0.07400034]]Network training:  60%|██████    | 3/5 [00:00<00:00,  5.69epoch(s)/s, Training loss(es)=[0.07400034]]Network training:  60%|██████    | 3/5 [00:00<00:00,  5.69epoch(s)/s, Training loss(es)=[0.06884637]]Network training:  80%|████████  | 4/5 [00:00<00:00,  6.06epoch(s)/s, Training loss(es)=[0.06884637]]Network training:  80%|████████  | 4/5 [00:00<00:00,  6.06epoch(s)/s, Training loss(es)=[0.07152691]]Network training: 100%|██████████| 5/5 [00:00<00:00,  6.41epoch(s)/s, Training loss(es)=[0.07152691]]Network training: 100%|██████████| 5/5 [00:00<00:00,  6.11epoch(s)/s, Training loss(es)=[0.07152691]]
+####################################################################
+Starting training iteration 3.
+Average action selection time:  0.23336174845695495
+Rollout length:  200
+Rewards obtained: [24.38853607401819]
+Network training:   0%|          | 0/5 [00:00<?, ?epoch(s)/s]Network training:   0%|          | 0/5 [00:00<?, ?epoch(s)/s, Training loss(es)=[0.12709819]]Network training:  20%|██        | 1/5 [00:00<00:01,  3.44epoch(s)/s, Training loss(es)=[0.12709819]]Network training:  20%|██        | 1/5 [00:00<00:01,  3.44epoch(s)/s, Training loss(es)=[0.11303009]]Network training:  40%|████      | 2/5 [00:00<00:00,  3.86epoch(s)/s, Training loss(es)=[0.11303009]]Network training:  40%|████      | 2/5 [00:00<00:00,  3.86epoch(s)/s, Training loss(es)=[0.10437045]]Network training:  60%|██████    | 3/5 [00:00<00:00,  3.77epoch(s)/s, Training loss(es)=[0.10437045]]Network training:  60%|██████    | 3/5 [00:01<00:00,  3.77epoch(s)/s, Training loss(es)=[0.0939423]] Network training:  80%|████████  | 4/5 [00:01<00:00,  3.61epoch(s)/s, Training loss(es)=[0.0939423]]Network training:  80%|████████  | 4/5 [00:01<00:00,  3.61epoch(s)/s, Training loss(es)=[0.09999508]]Network training: 100%|██████████| 5/5 [00:01<00:00,  4.09epoch(s)/s, Training loss(es)=[0.09999508]]Network training: 100%|██████████| 5/5 [00:01<00:00,  3.90epoch(s)/s, Training loss(es)=[0.09999508]]
+####################################################################
+Starting training iteration 4.
+Average action selection time:  0.23715928435325623
+Rollout length:  200
+Rewards obtained: [27.74009898411171]
+Network training:   0%|          | 0/5 [00:00<?, ?epoch(s)/s]Network training:   0%|          | 0/5 [00:00<?, ?epoch(s)/s, Training loss(es)=[0.1215862]]Network training:  20%|██        | 1/5 [00:00<00:01,  2.61epoch(s)/s, Training loss(es)=[0.1215862]]Network training:  20%|██        | 1/5 [00:00<00:01,  2.61epoch(s)/s, Training loss(es)=[0.11515839]]Network training:  40%|████      | 2/5 [00:00<00:00,  3.14epoch(s)/s, Training loss(es)=[0.11515839]]Network training:  40%|████      | 2/5 [00:00<00:00,  3.14epoch(s)/s, Training loss(es)=[0.11247224]]Network training:  60%|██████    | 3/5 [00:00<00:00,  3.28epoch(s)/s, Training loss(es)=[0.11247224]]Network training:  60%|██████    | 3/5 [00:01<00:00,  3.28epoch(s)/s, Training loss(es)=[0.11304427]]Network training:  80%|████████  | 4/5 [00:01<00:00,  3.07epoch(s)/s, Training loss(es)=[0.11304427]]Network training:  80%|████████  | 4/5 [00:01<00:00,  3.07epoch(s)/s, Training loss(es)=[0.10842508]]Network training: 100%|██████████| 5/5 [00:01<00:00,  3.21epoch(s)/s, Training loss(es)=[0.10842508]]Network training: 100%|██████████| 5/5 [00:01<00:00,  3.14epoch(s)/s, Training loss(es)=[0.10842508]]
+####################################################################
+Starting training iteration 5.
+Average action selection time:  0.23313067197799683
+Rollout length:  200
+Rewards obtained: [166.9621192214369]
+Network training:   0%|          | 0/5 [00:00<?, ?epoch(s)/s]Network training:   0%|          | 0/5 [00:00<?, ?epoch(s)/s, Training loss(es)=[0.19304465]]Network training:  20%|██        | 1/5 [00:00<00:01,  2.95epoch(s)/s, Training loss(es)=[0.19304465]]Network training:  20%|██        | 1/5 [00:00<00:01,  2.95epoch(s)/s, Training loss(es)=[0.18199277]]Network training:  40%|████      | 2/5 [00:00<00:01,  2.69epoch(s)/s, Training loss(es)=[0.18199277]]Network training:  40%|████      | 2/5 [00:01<00:01,  2.69epoch(s)/s, Training loss(es)=[0.1842672]] Network training:  60%|██████    | 3/5 [00:01<00:00,  2.78epoch(s)/s, Training loss(es)=[0.1842672]]Network training:  60%|██████    | 3/5 [00:01<00:00,  2.78epoch(s)/s, Training loss(es)=[0.18034507]]Network training:  80%|████████  | 4/5 [00:01<00:00,  2.89epoch(s)/s, Training loss(es)=[0.18034507]]Network training:  80%|████████  | 4/5 [00:01<00:00,  2.89epoch(s)/s, Training loss(es)=[0.17458437]]Network training: 100%|██████████| 5/5 [00:01<00:00,  2.86epoch(s)/s, Training loss(es)=[0.17458437]]Network training: 100%|██████████| 5/5 [00:01<00:00,  2.84epoch(s)/s, Training loss(es)=[0.17458437]]
+####################################################################
+Starting training iteration 6.
+Average action selection time:  0.2350737750530243
+Rollout length:  200
+Rewards obtained: [155.0635631392703]
+Network training:   0%|          | 0/5 [00:00<?, ?epoch(s)/s]Network training:   0%|          | 0/5 [00:00<?, ?epoch(s)/s, Training loss(es)=[0.13595547]]Network training:  20%|██        | 1/5 [00:00<00:01,  2.04epoch(s)/s, Training loss(es)=[0.13595547]]Network training:  20%|██        | 1/5 [00:00<00:01,  2.04epoch(s)/s, Training loss(es)=[0.13027433]]Network training:  40%|████      | 2/5 [00:00<00:01,  2.32epoch(s)/s, Training loss(es)=[0.13027433]]Network training:  40%|████      | 2/5 [00:01<00:01,  2.32epoch(s)/s, Training loss(es)=[0.1288609]] Network training:  60%|██████    | 3/5 [00:01<00:00,  2.30epoch(s)/s, Training loss(es)=[0.1288609]]Network training:  60%|██████    | 3/5 [00:01<00:00,  2.30epoch(s)/s, Training loss(es)=[0.12977622]]Network training:  80%|████████  | 4/5 [00:01<00:00,  2.31epoch(s)/s, Training loss(es)=[0.12977622]]Network training:  80%|████████  | 4/5 [00:02<00:00,  2.31epoch(s)/s, Training loss(es)=[0.12802167]]Network training: 100%|██████████| 5/5 [00:02<00:00,  2.29epoch(s)/s, Training loss(es)=[0.12802167]]Network training: 100%|██████████| 5/5 [00:02<00:00,  2.28epoch(s)/s, Training loss(es)=[0.12802167]]
+####################################################################
+Starting training iteration 7.
+Average action selection time:  0.22819158911705018
+Rollout length:  200
+Rewards obtained: [159.7240937543969]
+Network training:   0%|          | 0/5 [00:00<?, ?epoch(s)/s]Network training:   0%|          | 0/5 [00:00<?, ?epoch(s)/s, Training loss(es)=[0.1760692]]Network training:  20%|██        | 1/5 [00:00<00:02,  1.68epoch(s)/s, Training loss(es)=[0.1760692]]Network training:  20%|██        | 1/5 [00:01<00:02,  1.68epoch(s)/s, Training loss(es)=[0.1598217]]Network training:  40%|████      | 2/5 [00:01<00:01,  1.78epoch(s)/s, Training loss(es)=[0.1598217]]Network training:  40%|████      | 2/5 [00:01<00:01,  1.78epoch(s)/s, Training loss(es)=[0.15741366]]Network training:  60%|██████    | 3/5 [00:01<00:01,  1.89epoch(s)/s, Training loss(es)=[0.15741366]]Network training:  60%|██████    | 3/5 [00:02<00:01,  1.89epoch(s)/s, Training loss(es)=[0.14728029]]Network training:  80%|████████  | 4/5 [00:02<00:00,  2.00epoch(s)/s, Training loss(es)=[0.14728029]]Network training:  80%|████████  | 4/5 [00:02<00:00,  2.00epoch(s)/s, Training loss(es)=[0.15081415]]Network training: 100%|██████████| 5/5 [00:02<00:00,  1.95epoch(s)/s, Training loss(es)=[0.15081415]]Network training: 100%|██████████| 5/5 [00:02<00:00,  1.91epoch(s)/s, Training loss(es)=[0.15081415]]
+####################################################################
+Starting training iteration 8.
+Average action selection time:  0.22787651419639587
+Rollout length:  200
+Rewards obtained: [168.20646919535653]
+Network training:   0%|          | 0/5 [00:00<?, ?epoch(s)/s]Network training:   0%|          | 0/5 [00:00<?, ?epoch(s)/s, Training loss(es)=[0.1074549]]Network training:  20%|██        | 1/5 [00:00<00:02,  1.61epoch(s)/s, Training loss(es)=[0.1074549]]Network training:  20%|██        | 1/5 [00:01<00:02,  1.61epoch(s)/s, Training loss(es)=[0.10746492]]Network training:  40%|████      | 2/5 [00:01<00:01,  1.52epoch(s)/s, Training loss(es)=[0.10746492]]Network training:  40%|████      | 2/5 [00:01<00:01,  1.52epoch(s)/s, Training loss(es)=[0.10926586]]Network training:  60%|██████    | 3/5 [00:01<00:01,  1.68epoch(s)/s, Training loss(es)=[0.10926586]]Network training:  60%|██████    | 3/5 [00:02<00:01,  1.68epoch(s)/s, Training loss(es)=[0.10788064]]Network training:  80%|████████  | 4/5 [00:02<00:00,  1.80epoch(s)/s, Training loss(es)=[0.10788064]]Network training:  80%|████████  | 4/5 [00:02<00:00,  1.80epoch(s)/s, Training loss(es)=[0.11257275]]Network training: 100%|██████████| 5/5 [00:02<00:00,  1.72epoch(s)/s, Training loss(es)=[0.11257275]]Network training: 100%|██████████| 5/5 [00:02<00:00,  1.70epoch(s)/s, Training loss(es)=[0.11257275]]
+####################################################################
+Starting training iteration 9.
+Average action selection time:  0.24175385236740113
+Rollout length:  200
+Rewards obtained: [172.08144867801585]
+Network training:   0%|          | 0/5 [00:00<?, ?epoch(s)/s]Network training:   0%|          | 0/5 [00:00<?, ?epoch(s)/s, Training loss(es)=[0.13793801]]Network training:  20%|██        | 1/5 [00:00<00:02,  1.84epoch(s)/s, Training loss(es)=[0.13793801]]Network training:  20%|██        | 1/5 [00:01<00:02,  1.84epoch(s)/s, Training loss(es)=[0.12735106]]Network training:  40%|████      | 2/5 [00:01<00:01,  1.93epoch(s)/s, Training loss(es)=[0.12735106]]Network training:  40%|████      | 2/5 [00:01<00:01,  1.93epoch(s)/s, Training loss(es)=[0.12900414]]Network training:  60%|██████    | 3/5 [00:01<00:01,  1.88epoch(s)/s, Training loss(es)=[0.12900414]]Network training:  60%|██████    | 3/5 [00:02<00:01,  1.88epoch(s)/s, Training loss(es)=[0.12911086]]Network training:  80%|████████  | 4/5 [00:02<00:00,  1.90epoch(s)/s, Training loss(es)=[0.12911086]]Network training:  80%|████████  | 4/5 [00:02<00:00,  1.90epoch(s)/s, Training loss(es)=[0.12920949]]Network training: 100%|██████████| 5/5 [00:02<00:00,  1.84epoch(s)/s, Training loss(es)=[0.12920949]]Network training: 100%|██████████| 5/5 [00:02<00:00,  1.87epoch(s)/s, Training loss(es)=[0.12920949]]
+####################################################################
+Starting training iteration 10.
+Average action selection time:  0.23659610033035278
+Rollout length:  200
+Rewards obtained: [156.70972496097605]
+Network training:   0%|          | 0/5 [00:00<?, ?epoch(s)/s]Network training:   0%|          | 0/5 [00:00<?, ?epoch(s)/s, Training loss(es)=[0.09426116]]Network training:  20%|██        | 1/5 [00:00<00:02,  1.64epoch(s)/s, Training loss(es)=[0.09426116]]Network training:  20%|██        | 1/5 [00:01<00:02,  1.64epoch(s)/s, Training loss(es)=[0.08985043]]Network training:  40%|████      | 2/5 [00:01<00:01,  1.57epoch(s)/s, Training loss(es)=[0.08985043]]Network training:  40%|████      | 2/5 [00:01<00:01,  1.57epoch(s)/s, Training loss(es)=[0.0909316]] Network training:  60%|██████    | 3/5 [00:01<00:01,  1.47epoch(s)/s, Training loss(es)=[0.0909316]]Network training:  60%|██████    | 3/5 [00:02<00:01,  1.47epoch(s)/s, Training loss(es)=[0.09458865]]Network training:  80%|████████  | 4/5 [00:02<00:00,  1.50epoch(s)/s, Training loss(es)=[0.09458865]]Network training:  80%|████████  | 4/5 [00:03<00:00,  1.50epoch(s)/s, Training loss(es)=[0.08997241]]Network training: 100%|██████████| 5/5 [00:03<00:00,  1.51epoch(s)/s, Training loss(es)=[0.08997241]]Network training: 100%|██████████| 5/5 [00:03<00:00,  1.51epoch(s)/s, Training loss(es)=[0.08997241]]
+####################################################################
+Starting training iteration 11.
+Average action selection time:  0.23807593584060668
+Rollout length:  200
+Rewards obtained: [172.05500502718488]
+Network training:   0%|          | 0/5 [00:00<?, ?epoch(s)/s]Network training:   0%|          | 0/5 [00:00<?, ?epoch(s)/s, Training loss(es)=[0.12158704]]Network training:  20%|██        | 1/5 [00:00<00:03,  1.23epoch(s)/s, Training loss(es)=[0.12158704]]Network training:  20%|██        | 1/5 [00:01<00:03,  1.23epoch(s)/s, Training loss(es)=[0.11962034]]Network training:  40%|████      | 2/5 [00:01<00:02,  1.25epoch(s)/s, Training loss(es)=[0.11962034]]Network training:  40%|████      | 2/5 [00:02<00:02,  1.25epoch(s)/s, Training loss(es)=[0.12251929]]Network training:  60%|██████    | 3/5 [00:02<00:01,  1.34epoch(s)/s, Training loss(es)=[0.12251929]]Network training:  60%|██████    | 3/5 [00:03<00:01,  1.34epoch(s)/s, Training loss(es)=[0.1189001]] Network training:  80%|████████  | 4/5 [00:03<00:00,  1.35epoch(s)/s, Training loss(es)=[0.1189001]]Network training:  80%|████████  | 4/5 [00:03<00:00,  1.35epoch(s)/s, Training loss(es)=[0.12011613]]Network training: 100%|██████████| 5/5 [00:03<00:00,  1.37epoch(s)/s, Training loss(es)=[0.12011613]]Network training: 100%|██████████| 5/5 [00:03<00:00,  1.34epoch(s)/s, Training loss(es)=[0.12011613]]
+####################################################################
+Starting training iteration 12.
+Average action selection time:  0.22613024592399597
+Rollout length:  200
+Rewards obtained: [142.13885473378068]
+Network training:   0%|          | 0/5 [00:00<?, ?epoch(s)/s]Network training:   0%|          | 0/5 [00:00<?, ?epoch(s)/s, Training loss(es)=[0.11130985]]Network training:  20%|██        | 1/5 [00:00<00:03,  1.23epoch(s)/s, Training loss(es)=[0.11130985]]Network training:  20%|██        | 1/5 [00:01<00:03,  1.23epoch(s)/s, Training loss(es)=[0.10527731]]Network training:  40%|████      | 2/5 [00:01<00:02,  1.25epoch(s)/s, Training loss(es)=[0.10527731]]Network training:  40%|████      | 2/5 [00:02<00:02,  1.25epoch(s)/s, Training loss(es)=[0.10691695]]Network training:  60%|██████    | 3/5 [00:02<00:01,  1.29epoch(s)/s, Training loss(es)=[0.10691695]]Network training:  60%|██████    | 3/5 [00:03<00:01,  1.29epoch(s)/s, Training loss(es)=[0.10837308]]Network training:  80%|████████  | 4/5 [00:03<00:00,  1.33epoch(s)/s, Training loss(es)=[0.10837308]]Network training:  80%|████████  | 4/5 [00:03<00:00,  1.33epoch(s)/s, Training loss(es)=[0.10266261]]Network training: 100%|██████████| 5/5 [00:03<00:00,  1.35epoch(s)/s, Training loss(es)=[0.10266261]]Network training: 100%|██████████| 5/5 [00:03<00:00,  1.32epoch(s)/s, Training loss(es)=[0.10266261]]
+####################################################################
+Starting training iteration 13.
+Average action selection time:  0.22743257164955138
+Rollout length:  200
+Rewards obtained: [146.98469165178648]
+Network training:   0%|          | 0/5 [00:00<?, ?epoch(s)/s]Network training:   0%|          | 0/5 [00:00<?, ?epoch(s)/s, Training loss(es)=[0.08094391]]Network training:  20%|██        | 1/5 [00:00<00:03,  1.15epoch(s)/s, Training loss(es)=[0.08094391]]Network training:  20%|██        | 1/5 [00:01<00:03,  1.15epoch(s)/s, Training loss(es)=[0.07686772]]Network training:  40%|████      | 2/5 [00:01<00:02,  1.10epoch(s)/s, Training loss(es)=[0.07686772]]Network training:  40%|████      | 2/5 [00:02<00:02,  1.10epoch(s)/s, Training loss(es)=[0.07950301]]Network training:  60%|██████    | 3/5 [00:02<00:01,  1.03epoch(s)/s, Training loss(es)=[0.07950301]]Network training:  60%|██████    | 3/5 [00:03<00:01,  1.03epoch(s)/s, Training loss(es)=[0.07222593]]Network training:  80%|████████  | 4/5 [00:03<00:00,  1.06epoch(s)/s, Training loss(es)=[0.07222593]]Network training:  80%|████████  | 4/5 [00:04<00:00,  1.06epoch(s)/s, Training loss(es)=[0.0800514]] Network training: 100%|██████████| 5/5 [00:04<00:00,  1.09epoch(s)/s, Training loss(es)=[0.0800514]]Network training: 100%|██████████| 5/5 [00:04<00:00,  1.08epoch(s)/s, Training loss(es)=[0.0800514]]
+####################################################################
+Starting training iteration 14.
+Average action selection time:  0.2328697896003723
+Rollout length:  200
+Rewards obtained: [76.49710951861037]
+Network training:   0%|          | 0/5 [00:00<?, ?epoch(s)/s]Network training:   0%|          | 0/5 [00:00<?, ?epoch(s)/s, Training loss(es)=[0.06653865]]Network training:  20%|██        | 1/5 [00:00<00:03,  1.03epoch(s)/s, Training loss(es)=[0.06653865]]Network training:  20%|██        | 1/5 [00:01<00:03,  1.03epoch(s)/s, Training loss(es)=[0.06821452]]Network training:  40%|████      | 2/5 [00:01<00:02,  1.05epoch(s)/s, Training loss(es)=[0.06821452]]Network training:  40%|████      | 2/5 [00:02<00:02,  1.05epoch(s)/s, Training loss(es)=[0.06964993]]Network training:  60%|██████    | 3/5 [00:02<00:01,  1.08epoch(s)/s, Training loss(es)=[0.06964993]]Network training:  60%|██████    | 3/5 [00:03<00:01,  1.08epoch(s)/s, Training loss(es)=[0.06799926]]Network training:  80%|████████  | 4/5 [00:03<00:00,  1.03epoch(s)/s, Training loss(es)=[0.06799926]]Network training:  80%|████████  | 4/5 [00:04<00:00,  1.03epoch(s)/s, Training loss(es)=[0.06533099]]Network training: 100%|██████████| 5/5 [00:04<00:00,  1.07epoch(s)/s, Training loss(es)=[0.06533099]]Network training: 100%|██████████| 5/5 [00:04<00:00,  1.06epoch(s)/s, Training loss(es)=[0.06533099]]
+####################################################################
+Starting training iteration 15.
+Average action selection time:  0.2255906355381012
+Rollout length:  200
+Rewards obtained: [171.37736495557218]
+Network training:   0%|          | 0/5 [00:00<?, ?epoch(s)/s]Network training:   0%|          | 0/5 [00:00<?, ?epoch(s)/s, Training loss(es)=[0.09545548]]Network training:  20%|██        | 1/5 [00:00<00:03,  1.05epoch(s)/s, Training loss(es)=[0.09545548]]Network training:  20%|██        | 1/5 [00:01<00:03,  1.05epoch(s)/s, Training loss(es)=[0.09018112]]Network training:  40%|████      | 2/5 [00:01<00:02,  1.04epoch(s)/s, Training loss(es)=[0.09018112]]Network training:  40%|████      | 2/5 [00:02<00:02,  1.04epoch(s)/s, Training loss(es)=[0.08444522]]Network training:  60%|██████    | 3/5 [00:02<00:01,  1.02epoch(s)/s, Training loss(es)=[0.08444522]]Network training:  60%|██████    | 3/5 [00:03<00:01,  1.02epoch(s)/s, Training loss(es)=[0.08605137]]Network training:  80%|████████  | 4/5 [00:03<00:00,  1.00epoch(s)/s, Training loss(es)=[0.08605137]]Network training:  80%|████████  | 4/5 [00:05<00:00,  1.00epoch(s)/s, Training loss(es)=[0.08497641]]Network training: 100%|██████████| 5/5 [00:05<00:00,  1.04s/epoch(s), Training loss(es)=[0.08497641]]Network training: 100%|██████████| 5/5 [00:05<00:00,  1.01s/epoch(s), Training loss(es)=[0.08497641]]
+####################################################################
+Starting training iteration 16.
+Average action selection time:  0.2304789936542511
+Rollout length:  200
+Rewards obtained: [156.1820796115008]
+Network training:   0%|          | 0/5 [00:00<?, ?epoch(s)/s]Network training:   0%|          | 0/5 [00:01<?, ?epoch(s)/s, Training loss(es)=[0.08158911]]Network training:  20%|██        | 1/5 [00:01<00:04,  1.10s/epoch(s), Training loss(es)=[0.08158911]]Network training:  20%|██        | 1/5 [00:02<00:04,  1.10s/epoch(s), Training loss(es)=[0.08036854]]Network training:  40%|████      | 2/5 [00:02<00:03,  1.17s/epoch(s), Training loss(es)=[0.08036854]]Network training:  40%|████      | 2/5 [00:02<00:03,  1.17s/epoch(s), Training loss(es)=[0.08164278]]Network training:  60%|██████    | 3/5 [00:02<00:01,  1.45epoch(s)/s, Training loss(es)=[0.08164278]]Network training:  60%|██████    | 3/5 [00:03<00:01,  1.45epoch(s)/s, Training loss(es)=[0.08542046]]Network training:  80%|████████  | 4/5 [00:03<00:00,  1.07epoch(s)/s, Training loss(es)=[0.08542046]]Network training:  80%|████████  | 4/5 [00:04<00:00,  1.07epoch(s)/s, Training loss(es)=[0.08365218]]Network training: 100%|██████████| 5/5 [00:04<00:00,  1.01s/epoch(s), Training loss(es)=[0.08365218]]Network training: 100%|██████████| 5/5 [00:04<00:00,  1.03epoch(s)/s, Training loss(es)=[0.08365218]]
+####################################################################
+Starting training iteration 17.
+Average action selection time:  0.22939393639564515
+Rollout length:  200
+Rewards obtained: [142.14511664589313]
+Network training:   0%|          | 0/5 [00:00<?, ?epoch(s)/s]Network training:   0%|          | 0/5 [00:01<?, ?epoch(s)/s, Training loss(es)=[0.09209019]]Network training:  20%|██        | 1/5 [00:01<00:04,  1.24s/epoch(s), Training loss(es)=[0.09209019]]Network training:  20%|██        | 1/5 [00:02<00:04,  1.24s/epoch(s), Training loss(es)=[0.09196047]]Network training:  40%|████      | 2/5 [00:02<00:03,  1.21s/epoch(s), Training loss(es)=[0.09196047]]Network training:  40%|████      | 2/5 [00:03<00:03,  1.21s/epoch(s), Training loss(es)=[0.09003018]]Network training:  60%|██████    | 3/5 [00:03<00:02,  1.19s/epoch(s), Training loss(es)=[0.09003018]]Network training:  60%|██████    | 3/5 [00:04<00:02,  1.19s/epoch(s), Training loss(es)=[0.089797]]  Network training:  80%|████████  | 4/5 [00:04<00:01,  1.14s/epoch(s), Training loss(es)=[0.089797]]Network training:  80%|████████  | 4/5 [00:05<00:01,  1.14s/epoch(s), Training loss(es)=[0.09139786]]Network training: 100%|██████████| 5/5 [00:05<00:00,  1.15s/epoch(s), Training loss(es)=[0.09139786]]Network training: 100%|██████████| 5/5 [00:05<00:00,  1.16s/epoch(s), Training loss(es)=[0.09139786]]
+####################################################################
+Starting training iteration 18.
+Average action selection time:  0.21994388699531556
+Rollout length:  200
+Rewards obtained: [158.60508288213384]
+Network training:   0%|          | 0/5 [00:00<?, ?epoch(s)/s]Network training:   0%|          | 0/5 [00:01<?, ?epoch(s)/s, Training loss(es)=[0.09304179]]Network training:  20%|██        | 1/5 [00:01<00:05,  1.33s/epoch(s), Training loss(es)=[0.09304179]]Network training:  20%|██        | 1/5 [00:02<00:05,  1.33s/epoch(s), Training loss(es)=[0.08862703]]Network training:  40%|████      | 2/5 [00:02<00:03,  1.29s/epoch(s), Training loss(es)=[0.08862703]]Network training:  40%|████      | 2/5 [00:03<00:03,  1.29s/epoch(s), Training loss(es)=[0.08818023]]Network training:  60%|██████    | 3/5 [00:03<00:02,  1.26s/epoch(s), Training loss(es)=[0.08818023]]Network training:  60%|██████    | 3/5 [00:05<00:02,  1.26s/epoch(s), Training loss(es)=[0.08847073]]Network training:  80%|████████  | 4/5 [00:05<00:01,  1.24s/epoch(s), Training loss(es)=[0.08847073]]Network training:  80%|████████  | 4/5 [00:06<00:01,  1.24s/epoch(s), Training loss(es)=[0.08689898]]Network training: 100%|██████████| 5/5 [00:06<00:00,  1.24s/epoch(s), Training loss(es)=[0.08689898]]Network training: 100%|██████████| 5/5 [00:06<00:00,  1.25s/epoch(s), Training loss(es)=[0.08689898]]
+####################################################################
+Starting training iteration 19.
+Average action selection time:  0.22328839778900147
+Rollout length:  200
+Rewards obtained: [165.00307658060703]
+Network training:   0%|          | 0/5 [00:00<?, ?epoch(s)/s]Network training:   0%|          | 0/5 [00:01<?, ?epoch(s)/s, Training loss(es)=[0.07662596]]Network training:  20%|██        | 1/5 [00:01<00:05,  1.25s/epoch(s), Training loss(es)=[0.07662596]]Network training:  20%|██        | 1/5 [00:02<00:05,  1.25s/epoch(s), Training loss(es)=[0.0771574]] Network training:  40%|████      | 2/5 [00:02<00:04,  1.42s/epoch(s), Training loss(es)=[0.0771574]]Network training:  40%|████      | 2/5 [00:04<00:04,  1.42s/epoch(s), Training loss(es)=[0.07596947]]Network training:  60%|██████    | 3/5 [00:04<00:02,  1.34s/epoch(s), Training loss(es)=[0.07596947]]Network training:  60%|██████    | 3/5 [00:05<00:02,  1.34s/epoch(s), Training loss(es)=[0.07568715]]Network training:  80%|████████  | 4/5 [00:05<00:01,  1.29s/epoch(s), Training loss(es)=[0.07568715]]Network training:  80%|████████  | 4/5 [00:06<00:01,  1.29s/epoch(s), Training loss(es)=[0.07880516]]Network training: 100%|██████████| 5/5 [00:06<00:00,  1.24s/epoch(s), Training loss(es)=[0.07880516]]Network training: 100%|██████████| 5/5 [00:06<00:00,  1.28s/epoch(s), Training loss(es)=[0.07880516]]
+####################################################################
+Starting training iteration 20.
+Average action selection time:  0.22162840127944947
+Rollout length:  200
+Rewards obtained: [163.39080089389418]
+Network training:   0%|          | 0/5 [00:00<?, ?epoch(s)/s]Network training:   0%|          | 0/5 [00:01<?, ?epoch(s)/s, Training loss(es)=[0.07749502]]Network training:  20%|██        | 1/5 [00:01<00:04,  1.22s/epoch(s), Training loss(es)=[0.07749502]]Network training:  20%|██        | 1/5 [00:02<00:04,  1.22s/epoch(s), Training loss(es)=[0.07769139]]Network training:  40%|████      | 2/5 [00:02<00:03,  1.27s/epoch(s), Training loss(es)=[0.07769139]]Network training:  40%|████      | 2/5 [00:03<00:03,  1.27s/epoch(s), Training loss(es)=[0.07956801]]Network training:  60%|██████    | 3/5 [00:03<00:02,  1.29s/epoch(s), Training loss(es)=[0.07956801]]Network training:  60%|██████    | 3/5 [00:05<00:02,  1.29s/epoch(s), Training loss(es)=[0.07667619]]Network training:  80%|████████  | 4/5 [00:05<00:01,  1.26s/epoch(s), Training loss(es)=[0.07667619]]Network training:  80%|████████  | 4/5 [00:06<00:01,  1.26s/epoch(s), Training loss(es)=[0.07629791]]Network training: 100%|██████████| 5/5 [00:06<00:00,  1.27s/epoch(s), Training loss(es)=[0.07629791]]Network training: 100%|██████████| 5/5 [00:06<00:00,  1.27s/epoch(s), Training loss(es)=[0.07629791]]
+####################################################################
+Starting training iteration 21.
+Average action selection time:  0.21943766474723816
+Rollout length:  200
+Rewards obtained: [152.05239111761213]
+Network training:   0%|          | 0/5 [00:00<?, ?epoch(s)/s]Network training:   0%|          | 0/5 [00:01<?, ?epoch(s)/s, Training loss(es)=[0.07242678]]Network training:  20%|██        | 1/5 [00:01<00:05,  1.37s/epoch(s), Training loss(es)=[0.07242678]]Network training:  20%|██        | 1/5 [00:02<00:05,  1.37s/epoch(s), Training loss(es)=[0.06951043]]Network training:  40%|████      | 2/5 [00:02<00:04,  1.43s/epoch(s), Training loss(es)=[0.06951043]]Network training:  40%|████      | 2/5 [00:04<00:04,  1.43s/epoch(s), Training loss(es)=[0.07109217]]Network training:  60%|██████    | 3/5 [00:04<00:02,  1.39s/epoch(s), Training loss(es)=[0.07109217]]Network training:  60%|██████    | 3/5 [00:05<00:02,  1.39s/epoch(s), Training loss(es)=[0.0682605]] Network training:  80%|████████  | 4/5 [00:05<00:01,  1.39s/epoch(s), Training loss(es)=[0.0682605]]Network training:  80%|████████  | 4/5 [00:07<00:01,  1.39s/epoch(s), Training loss(es)=[0.07535247]]Network training: 100%|██████████| 5/5 [00:07<00:00,  1.44s/epoch(s), Training loss(es)=[0.07535247]]Network training: 100%|██████████| 5/5 [00:07<00:00,  1.42s/epoch(s), Training loss(es)=[0.07535247]]
+####################################################################
+Starting training iteration 22.
+Average action selection time:  0.23011044263839722
+Rollout length:  200
+Rewards obtained: [164.41281057643948]
+Network training:   0%|          | 0/5 [00:00<?, ?epoch(s)/s]Network training:   0%|          | 0/5 [00:01<?, ?epoch(s)/s, Training loss(es)=[0.08888005]]Network training:  20%|██        | 1/5 [00:01<00:04,  1.21s/epoch(s), Training loss(es)=[0.08888005]]Network training:  20%|██        | 1/5 [00:02<00:04,  1.21s/epoch(s), Training loss(es)=[0.08717446]]Network training:  40%|████      | 2/5 [00:02<00:03,  1.28s/epoch(s), Training loss(es)=[0.08717446]]Network training:  40%|████      | 2/5 [00:03<00:03,  1.28s/epoch(s), Training loss(es)=[0.08545614]]Network training:  60%|██████    | 3/5 [00:03<00:02,  1.30s/epoch(s), Training loss(es)=[0.08545614]]Network training:  60%|██████    | 3/5 [00:05<00:02,  1.30s/epoch(s), Training loss(es)=[0.08471644]]Network training:  80%|████████  | 4/5 [00:05<00:01,  1.36s/epoch(s), Training loss(es)=[0.08471644]]Network training:  80%|████████  | 4/5 [00:06<00:01,  1.36s/epoch(s), Training loss(es)=[0.0864956]] Network training: 100%|██████████| 5/5 [00:06<00:00,  1.36s/epoch(s), Training loss(es)=[0.0864956]]Network training: 100%|██████████| 5/5 [00:06<00:00,  1.33s/epoch(s), Training loss(es)=[0.0864956]]
+####################################################################
+Starting training iteration 23.
+Average action selection time:  0.23418547272682189
+Rollout length:  200
+Rewards obtained: [158.43973793944613]
+Network training:   0%|          | 0/5 [00:00<?, ?epoch(s)/s]Network training:   0%|          | 0/5 [00:01<?, ?epoch(s)/s, Training loss(es)=[0.07539237]]Network training:  20%|██        | 1/5 [00:01<00:05,  1.27s/epoch(s), Training loss(es)=[0.07539237]]Network training:  20%|██        | 1/5 [00:02<00:05,  1.27s/epoch(s), Training loss(es)=[0.06925724]]Network training:  40%|████      | 2/5 [00:02<00:03,  1.29s/epoch(s), Training loss(es)=[0.06925724]]Network training:  40%|████      | 2/5 [00:02<00:03,  1.29s/epoch(s), Training loss(es)=[0.07071539]]Network training:  40%|████      | 2/5 [00:03<00:03,  1.29s/epoch(s), Training loss(es)=[0.07178188]]Network training:  80%|████████  | 4/5 [00:03<00:00,  1.14epoch(s)/s, Training loss(es)=[0.07178188]]Network training:  80%|████████  | 4/5 [00:05<00:00,  1.14epoch(s)/s, Training loss(es)=[0.0684226]] Network training: 100%|██████████| 5/5 [00:05<00:00,  1.09s/epoch(s), Training loss(es)=[0.0684226]]Network training: 100%|██████████| 5/5 [00:05<00:00,  1.08s/epoch(s), Training loss(es)=[0.0684226]]
+####################################################################
+Starting training iteration 24.
+Average action selection time:  0.23950325608253478
+Rollout length:  200
+Rewards obtained: [157.02983379441653]
+Network training:   0%|          | 0/5 [00:00<?, ?epoch(s)/s]Network training:   0%|          | 0/5 [00:01<?, ?epoch(s)/s, Training loss(es)=[0.10826021]]Network training:  20%|██        | 1/5 [00:01<00:05,  1.47s/epoch(s), Training loss(es)=[0.10826021]]Network training:  20%|██        | 1/5 [00:02<00:05,  1.47s/epoch(s), Training loss(es)=[0.09179372]]Network training:  40%|████      | 2/5 [00:02<00:04,  1.39s/epoch(s), Training loss(es)=[0.09179372]]Network training:  40%|████      | 2/5 [00:04<00:04,  1.39s/epoch(s), Training loss(es)=[0.08808611]]Network training:  60%|██████    | 3/5 [00:04<00:02,  1.40s/epoch(s), Training loss(es)=[0.08808611]]Network training:  60%|██████    | 3/5 [00:05<00:02,  1.40s/epoch(s), Training loss(es)=[0.08382181]]Network training:  80%|████████  | 4/5 [00:05<00:01,  1.35s/epoch(s), Training loss(es)=[0.08382181]]Network training:  80%|████████  | 4/5 [00:06<00:01,  1.35s/epoch(s), Training loss(es)=[0.09435888]]Network training: 100%|██████████| 5/5 [00:06<00:00,  1.17s/epoch(s), Training loss(es)=[0.09435888]]Network training: 100%|██████████| 5/5 [00:06<00:00,  1.27s/epoch(s), Training loss(es)=[0.09435888]]
+####################################################################
+Starting training iteration 25.
+Average action selection time:  0.23413989424705506
+Rollout length:  200
+Rewards obtained: [155.9575469163066]
+Network training:   0%|          | 0/5 [00:00<?, ?epoch(s)/s]Network training:   0%|          | 0/5 [00:01<?, ?epoch(s)/s, Training loss(es)=[0.08453248]]Network training:  20%|██        | 1/5 [00:01<00:06,  1.57s/epoch(s), Training loss(es)=[0.08453248]]Network training:  20%|██        | 1/5 [00:03<00:06,  1.57s/epoch(s), Training loss(es)=[0.08139095]]Network training:  40%|████      | 2/5 [00:03<00:04,  1.63s/epoch(s), Training loss(es)=[0.08139095]]Network training:  40%|████      | 2/5 [00:04<00:04,  1.63s/epoch(s), Training loss(es)=[0.08413216]]Network training:  60%|██████    | 3/5 [00:04<00:02,  1.39s/epoch(s), Training loss(es)=[0.08413216]]Network training:  60%|██████    | 3/5 [00:05<00:02,  1.39s/epoch(s), Training loss(es)=[0.08725568]]Network training:  80%|████████  | 4/5 [00:05<00:01,  1.17s/epoch(s), Training loss(es)=[0.08725568]]Network training:  80%|████████  | 4/5 [00:06<00:01,  1.17s/epoch(s), Training loss(es)=[0.08007099]]Network training: 100%|██████████| 5/5 [00:06<00:00,  1.11s/epoch(s), Training loss(es)=[0.08007099]]Network training: 100%|██████████| 5/5 [00:06<00:00,  1.24s/epoch(s), Training loss(es)=[0.08007099]]
+####################################################################
+Starting training iteration 26.
+Average action selection time:  0.22964905619621276
+Rollout length:  200
+Rewards obtained: [157.454360382255]
+Network training:   0%|          | 0/5 [00:00<?, ?epoch(s)/s]Network training:   0%|          | 0/5 [00:01<?, ?epoch(s)/s, Training loss(es)=[0.09093129]]Network training:  20%|██        | 1/5 [00:01<00:06,  1.59s/epoch(s), Training loss(es)=[0.09093129]]Network training:  20%|██        | 1/5 [00:03<00:06,  1.59s/epoch(s), Training loss(es)=[0.09097116]]Network training:  40%|████      | 2/5 [00:03<00:05,  1.73s/epoch(s), Training loss(es)=[0.09097116]]Network training:  40%|████      | 2/5 [00:04<00:05,  1.73s/epoch(s), Training loss(es)=[0.08583474]]Network training:  60%|██████    | 3/5 [00:04<00:03,  1.52s/epoch(s), Training loss(es)=[0.08583474]]Network training:  60%|██████    | 3/5 [00:05<00:03,  1.52s/epoch(s), Training loss(es)=[0.08446819]]Network training:  80%|████████  | 4/5 [00:05<00:01,  1.33s/epoch(s), Training loss(es)=[0.08446819]]Network training:  80%|████████  | 4/5 [00:06<00:01,  1.33s/epoch(s), Training loss(es)=[0.07358947]]Network training: 100%|██████████| 5/5 [00:06<00:00,  1.20s/epoch(s), Training loss(es)=[0.07358947]]Network training: 100%|██████████| 5/5 [00:06<00:00,  1.34s/epoch(s), Training loss(es)=[0.07358947]]
+####################################################################
+Starting training iteration 27.
+Average action selection time:  0.22875869154930115
+Rollout length:  200
+Rewards obtained: [160.15063971569376]
+Network training:   0%|          | 0/5 [00:00<?, ?epoch(s)/s]Network training:   0%|          | 0/5 [00:01<?, ?epoch(s)/s, Training loss(es)=[0.09906051]]Network training:  20%|██        | 1/5 [00:01<00:07,  1.85s/epoch(s), Training loss(es)=[0.09906051]]Network training:  20%|██        | 1/5 [00:03<00:07,  1.85s/epoch(s), Training loss(es)=[0.09331157]]Network training:  40%|████      | 2/5 [00:03<00:05,  1.72s/epoch(s), Training loss(es)=[0.09331157]]Network training:  40%|████      | 2/5 [00:04<00:05,  1.72s/epoch(s), Training loss(es)=[0.09280781]]Network training:  60%|██████    | 3/5 [00:04<00:03,  1.60s/epoch(s), Training loss(es)=[0.09280781]]Network training:  60%|██████    | 3/5 [00:06<00:03,  1.60s/epoch(s), Training loss(es)=[0.08806128]]Network training:  80%|████████  | 4/5 [00:06<00:01,  1.57s/epoch(s), Training loss(es)=[0.08806128]]Network training:  80%|████████  | 4/5 [00:07<00:01,  1.57s/epoch(s), Training loss(es)=[0.08876693]]Network training: 100%|██████████| 5/5 [00:07<00:00,  1.47s/epoch(s), Training loss(es)=[0.08876693]]Network training: 100%|██████████| 5/5 [00:07<00:00,  1.55s/epoch(s), Training loss(es)=[0.08876693]]
+####################################################################
+Starting training iteration 28.
+Average action selection time:  0.22098661899566652
+Rollout length:  200
+Rewards obtained: [166.15571215454975]
+Network training:   0%|          | 0/5 [00:00<?, ?epoch(s)/s]Network training:   0%|          | 0/5 [00:01<?, ?epoch(s)/s, Training loss(es)=[0.07172477]]Network training:  20%|██        | 1/5 [00:01<00:07,  1.87s/epoch(s), Training loss(es)=[0.07172477]]Network training:  20%|██        | 1/5 [00:03<00:07,  1.87s/epoch(s), Training loss(es)=[0.06672697]]Network training:  40%|████      | 2/5 [00:03<00:05,  1.71s/epoch(s), Training loss(es)=[0.06672697]]Network training:  40%|████      | 2/5 [00:04<00:05,  1.71s/epoch(s), Training loss(es)=[0.067222]]  Network training:  60%|██████    | 3/5 [00:04<00:03,  1.59s/epoch(s), Training loss(es)=[0.067222]]Network training:  60%|██████    | 3/5 [00:06<00:03,  1.59s/epoch(s), Training loss(es)=[0.06805888]]Network training:  80%|████████  | 4/5 [00:06<00:01,  1.58s/epoch(s), Training loss(es)=[0.06805888]]Network training:  80%|████████  | 4/5 [00:08<00:01,  1.58s/epoch(s), Training loss(es)=[0.06751362]]Network training: 100%|██████████| 5/5 [00:08<00:00,  1.60s/epoch(s), Training loss(es)=[0.06751362]]Network training: 100%|██████████| 5/5 [00:08<00:00,  1.63s/epoch(s), Training loss(es)=[0.06751362]]
+####################################################################
+Starting training iteration 29.
+Average action selection time:  0.22446566343307495
+Rollout length:  200
+Rewards obtained: [133.89027933016382]
+Network training:   0%|          | 0/5 [00:00<?, ?epoch(s)/s]Network training:   0%|          | 0/5 [00:00<?, ?epoch(s)/s, Training loss(es)=[0.06831165]]Network training:  20%|██        | 1/5 [00:00<00:02,  1.73epoch(s)/s, Training loss(es)=[0.06831165]]Network training:  20%|██        | 1/5 [00:02<00:02,  1.73epoch(s)/s, Training loss(es)=[0.06999452]]Network training:  40%|████      | 2/5 [00:02<00:03,  1.22s/epoch(s), Training loss(es)=[0.06999452]]Network training:  40%|████      | 2/5 [00:03<00:03,  1.22s/epoch(s), Training loss(es)=[0.06765027]]Network training:  60%|██████    | 3/5 [00:03<00:02,  1.38s/epoch(s), Training loss(es)=[0.06765027]]Network training:  60%|██████    | 3/5 [00:05<00:02,  1.38s/epoch(s), Training loss(es)=[0.06690791]]Network training:  80%|████████  | 4/5 [00:05<00:01,  1.46s/epoch(s), Training loss(es)=[0.06690791]]Network training:  80%|████████  | 4/5 [00:07<00:01,  1.46s/epoch(s), Training loss(es)=[0.06670696]]Network training: 100%|██████████| 5/5 [00:07<00:00,  1.65s/epoch(s), Training loss(es)=[0.06670696]]Network training: 100%|██████████| 5/5 [00:07<00:00,  1.48s/epoch(s), Training loss(es)=[0.06670696]]
+####################################################################
+Starting training iteration 30.
+Average action selection time:  0.22226203799247743
+Rollout length:  200
+Rewards obtained: [158.19916736173064]
+Network training:   0%|          | 0/5 [00:00<?, ?epoch(s)/s]Network training:   0%|          | 0/5 [00:01<?, ?epoch(s)/s, Training loss(es)=[0.07663148]]Network training:  20%|██        | 1/5 [00:01<00:06,  1.70s/epoch(s), Training loss(es)=[0.07663148]]Network training:  20%|██        | 1/5 [00:03<00:06,  1.70s/epoch(s), Training loss(es)=[0.08208666]]Network training:  40%|████      | 2/5 [00:03<00:05,  1.72s/epoch(s), Training loss(es)=[0.08208666]]Network training:  40%|████      | 2/5 [00:05<00:05,  1.72s/epoch(s), Training loss(es)=[0.08283209]]Network training:  60%|██████    | 3/5 [00:05<00:03,  1.79s/epoch(s), Training loss(es)=[0.08283209]]Network training:  60%|██████    | 3/5 [00:07<00:03,  1.79s/epoch(s), Training loss(es)=[0.08411094]]Network training:  80%|████████  | 4/5 [00:07<00:01,  1.93s/epoch(s), Training loss(es)=[0.08411094]]Network training:  80%|████████  | 4/5 [00:09<00:01,  1.93s/epoch(s), Training loss(es)=[0.08104831]]Network training: 100%|██████████| 5/5 [00:09<00:00,  1.92s/epoch(s), Training loss(es)=[0.08104831]]Network training: 100%|██████████| 5/5 [00:09<00:00,  1.87s/epoch(s), Training loss(es)=[0.08104831]]
+####################################################################
+Starting training iteration 31.
+Average action selection time:  0.21627358317375184
+Rollout length:  200
+Rewards obtained: [171.66623925157816]
+Network training:   0%|          | 0/5 [00:00<?, ?epoch(s)/s]Network training:   0%|          | 0/5 [00:01<?, ?epoch(s)/s, Training loss(es)=[0.06522834]]Network training:  20%|██        | 1/5 [00:01<00:06,  1.61s/epoch(s), Training loss(es)=[0.06522834]]Network training:  20%|██        | 1/5 [00:03<00:06,  1.61s/epoch(s), Training loss(es)=[0.06556307]]Network training:  40%|████      | 2/5 [00:03<00:05,  1.79s/epoch(s), Training loss(es)=[0.06556307]]Network training:  40%|████      | 2/5 [00:05<00:05,  1.79s/epoch(s), Training loss(es)=[0.06588849]]Network training:  60%|██████    | 3/5 [00:05<00:03,  1.87s/epoch(s), Training loss(es)=[0.06588849]]Network training:  60%|██████    | 3/5 [00:07<00:03,  1.87s/epoch(s), Training loss(es)=[0.06631951]]Network training:  80%|████████  | 4/5 [00:07<00:01,  1.85s/epoch(s), Training loss(es)=[0.06631951]]Network training:  80%|████████  | 4/5 [00:09<00:01,  1.85s/epoch(s), Training loss(es)=[0.06263056]]Network training: 100%|██████████| 5/5 [00:09<00:00,  1.89s/epoch(s), Training loss(es)=[0.06263056]]Network training: 100%|██████████| 5/5 [00:09<00:00,  1.85s/epoch(s), Training loss(es)=[0.06263056]]
+####################################################################
+Starting training iteration 32.
+Average action selection time:  0.21537589073181151
+Rollout length:  200
+Rewards obtained: [160.1402831033153]
+Network training:   0%|          | 0/5 [00:00<?, ?epoch(s)/s]Network training:   0%|          | 0/5 [00:01<?, ?epoch(s)/s, Training loss(es)=[0.08989842]]Network training:  20%|██        | 1/5 [00:01<00:07,  1.96s/epoch(s), Training loss(es)=[0.08989842]]Network training:  20%|██        | 1/5 [00:04<00:07,  1.96s/epoch(s), Training loss(es)=[0.08430126]]Network training:  40%|████      | 2/5 [00:04<00:06,  2.06s/epoch(s), Training loss(es)=[0.08430126]]Network training:  40%|████      | 2/5 [00:05<00:06,  2.06s/epoch(s), Training loss(es)=[0.08272448]]Network training:  60%|██████    | 3/5 [00:05<00:03,  1.99s/epoch(s), Training loss(es)=[0.08272448]]Network training:  60%|██████    | 3/5 [00:08<00:03,  1.99s/epoch(s), Training loss(es)=[0.07118652]]Network training:  80%|████████  | 4/5 [00:08<00:02,  2.04s/epoch(s), Training loss(es)=[0.07118652]]Network training:  80%|████████  | 4/5 [00:10<00:02,  2.04s/epoch(s), Training loss(es)=[0.07754461]]Network training: 100%|██████████| 5/5 [00:10<00:00,  2.06s/epoch(s), Training loss(es)=[0.07754461]]Network training: 100%|██████████| 5/5 [00:10<00:00,  2.04s/epoch(s), Training loss(es)=[0.07754461]]
+####################################################################
+Starting training iteration 33.
+Average action selection time:  0.218496253490448
+Rollout length:  200
+Rewards obtained: [174.4718413986066]
+Network training:   0%|          | 0/5 [00:00<?, ?epoch(s)/s]Network training:   0%|          | 0/5 [00:02<?, ?epoch(s)/s, Training loss(es)=[0.06515443]]Network training:  20%|██        | 1/5 [00:02<00:09,  2.40s/epoch(s), Training loss(es)=[0.06515443]]Network training:  20%|██        | 1/5 [00:04<00:09,  2.40s/epoch(s), Training loss(es)=[0.07199872]]Network training:  40%|████      | 2/5 [00:04<00:06,  2.33s/epoch(s), Training loss(es)=[0.07199872]]Network training:  40%|████      | 2/5 [00:06<00:06,  2.33s/epoch(s), Training loss(es)=[0.0752743]] Network training:  60%|██████    | 3/5 [00:06<00:04,  2.25s/epoch(s), Training loss(es)=[0.0752743]]Network training:  60%|██████    | 3/5 [00:09<00:04,  2.25s/epoch(s), Training loss(es)=[0.06590941]]Network training:  80%|████████  | 4/5 [00:09<00:02,  2.23s/epoch(s), Training loss(es)=[0.06590941]]Network training:  80%|████████  | 4/5 [00:10<00:02,  2.23s/epoch(s), Training loss(es)=[0.07139856]]Network training: 100%|██████████| 5/5 [00:10<00:00,  1.86s/epoch(s), Training loss(es)=[0.07139856]]Network training: 100%|██████████| 5/5 [00:10<00:00,  2.05s/epoch(s), Training loss(es)=[0.07139856]]
+####################################################################
+Starting training iteration 34.
+Average action selection time:  0.21999332904815674
+Rollout length:  200
+Rewards obtained: [174.39217903795608]
+Network training:   0%|          | 0/5 [00:00<?, ?epoch(s)/s]Network training:   0%|          | 0/5 [00:02<?, ?epoch(s)/s, Training loss(es)=[0.07740229]]Network training:  20%|██        | 1/5 [00:02<00:08,  2.24s/epoch(s), Training loss(es)=[0.07740229]]Network training:  20%|██        | 1/5 [00:04<00:08,  2.24s/epoch(s), Training loss(es)=[0.0714776]] Network training:  40%|████      | 2/5 [00:04<00:06,  2.22s/epoch(s), Training loss(es)=[0.0714776]]Network training:  40%|████      | 2/5 [00:06<00:06,  2.22s/epoch(s), Training loss(es)=[0.07770108]]Network training:  60%|██████    | 3/5 [00:06<00:04,  2.22s/epoch(s), Training loss(es)=[0.07770108]]Network training:  60%|██████    | 3/5 [00:08<00:04,  2.22s/epoch(s), Training loss(es)=[0.07620292]]Network training:  80%|████████  | 4/5 [00:08<00:02,  2.18s/epoch(s), Training loss(es)=[0.07620292]]Network training:  80%|████████  | 4/5 [00:10<00:02,  2.18s/epoch(s), Training loss(es)=[0.07935673]]Network training: 100%|██████████| 5/5 [00:10<00:00,  2.19s/epoch(s), Training loss(es)=[0.07935673]]Network training: 100%|██████████| 5/5 [00:10<00:00,  2.20s/epoch(s), Training loss(es)=[0.07935673]]
+####################################################################
+Starting training iteration 35.
+Average action selection time:  0.20643458962440492
+Rollout length:  200
+Rewards obtained: [173.67804892251252]
+Network training:   0%|          | 0/5 [00:00<?, ?epoch(s)/s]Network training:   0%|          | 0/5 [00:02<?, ?epoch(s)/s, Training loss(es)=[0.06786276]]Network training:  20%|██        | 1/5 [00:02<00:10,  2.63s/epoch(s), Training loss(es)=[0.06786276]]Network training:  20%|██        | 1/5 [00:05<00:10,  2.63s/epoch(s), Training loss(es)=[0.07199302]]Network training:  40%|████      | 2/5 [00:05<00:07,  2.52s/epoch(s), Training loss(es)=[0.07199302]]Network training:  40%|████      | 2/5 [00:07<00:07,  2.52s/epoch(s), Training loss(es)=[0.0682224]] Network training:  60%|██████    | 3/5 [00:07<00:05,  2.51s/epoch(s), Training loss(es)=[0.0682224]]Network training:  60%|██████    | 3/5 [00:09<00:05,  2.51s/epoch(s), Training loss(es)=[0.0675408]]Network training:  80%|████████  | 4/5 [00:09<00:02,  2.48s/epoch(s), Training loss(es)=[0.0675408]]Network training:  80%|████████  | 4/5 [00:12<00:02,  2.48s/epoch(s), Training loss(es)=[0.07008037]]Network training: 100%|██████████| 5/5 [00:12<00:00,  2.39s/epoch(s), Training loss(es)=[0.07008037]]Network training: 100%|██████████| 5/5 [00:12<00:00,  2.45s/epoch(s), Training loss(es)=[0.07008037]]
+####################################################################
+Starting training iteration 36.
+Average action selection time:  0.21307544469833373
+Rollout length:  200
+Rewards obtained: [166.33890571598675]
+Network training:   0%|          | 0/5 [00:00<?, ?epoch(s)/s]Network training:   0%|          | 0/5 [00:02<?, ?epoch(s)/s, Training loss(es)=[0.07688478]]Network training:  20%|██        | 1/5 [00:02<00:09,  2.45s/epoch(s), Training loss(es)=[0.07688478]]Network training:  20%|██        | 1/5 [00:03<00:09,  2.45s/epoch(s), Training loss(es)=[0.08292405]]Network training:  40%|████      | 2/5 [00:03<00:04,  1.66s/epoch(s), Training loss(es)=[0.08292405]]Network training:  40%|████      | 2/5 [00:05<00:04,  1.66s/epoch(s), Training loss(es)=[0.07284203]]Network training:  60%|██████    | 3/5 [00:05<00:03,  1.95s/epoch(s), Training loss(es)=[0.07284203]]Network training:  60%|██████    | 3/5 [00:08<00:03,  1.95s/epoch(s), Training loss(es)=[0.08185454]]Network training:  80%|████████  | 4/5 [00:08<00:02,  2.08s/epoch(s), Training loss(es)=[0.08185454]]Network training:  80%|████████  | 4/5 [00:10<00:02,  2.08s/epoch(s), Training loss(es)=[0.06629322]]Network training: 100%|██████████| 5/5 [00:10<00:00,  2.11s/epoch(s), Training loss(es)=[0.06629322]]Network training: 100%|██████████| 5/5 [00:10<00:00,  2.06s/epoch(s), Training loss(es)=[0.06629322]]
+####################################################################
+Starting training iteration 37.
+Average action selection time:  0.21595662593841553
+Rollout length:  200
+Rewards obtained: [172.889919851439]
+Network training:   0%|          | 0/5 [00:00<?, ?epoch(s)/s]Network training:   0%|          | 0/5 [00:02<?, ?epoch(s)/s, Training loss(es)=[0.07066131]]Network training:  20%|██        | 1/5 [00:02<00:09,  2.28s/epoch(s), Training loss(es)=[0.07066131]]Network training:  20%|██        | 1/5 [00:04<00:09,  2.28s/epoch(s), Training loss(es)=[0.07236569]]Network training:  40%|████      | 2/5 [00:04<00:07,  2.50s/epoch(s), Training loss(es)=[0.07236569]]Network training:  40%|████      | 2/5 [00:07<00:07,  2.50s/epoch(s), Training loss(es)=[0.06933339]]Network training:  60%|██████    | 3/5 [00:07<00:05,  2.60s/epoch(s), Training loss(es)=[0.06933339]]Network training:  60%|██████    | 3/5 [00:10<00:05,  2.60s/epoch(s), Training loss(es)=[0.07072826]]Network training:  80%|████████  | 4/5 [00:10<00:02,  2.62s/epoch(s), Training loss(es)=[0.07072826]]Network training:  80%|████████  | 4/5 [00:11<00:02,  2.62s/epoch(s), Training loss(es)=[0.07099684]]Network training: 100%|██████████| 5/5 [00:11<00:00,  2.19s/epoch(s), Training loss(es)=[0.07099684]]Network training: 100%|██████████| 5/5 [00:11<00:00,  2.35s/epoch(s), Training loss(es)=[0.07099684]]
+####################################################################
+Starting training iteration 38.
+Average action selection time:  0.21594038128852844
+Rollout length:  200
+Rewards obtained: [171.80866937154263]
+Network training:   0%|          | 0/5 [00:00<?, ?epoch(s)/s]Network training:   0%|          | 0/5 [00:02<?, ?epoch(s)/s, Training loss(es)=[0.07124195]]Network training:  20%|██        | 1/5 [00:02<00:09,  2.49s/epoch(s), Training loss(es)=[0.07124195]]Network training:  20%|██        | 1/5 [00:04<00:09,  2.49s/epoch(s), Training loss(es)=[0.07909074]]Network training:  40%|████      | 2/5 [00:04<00:07,  2.50s/epoch(s), Training loss(es)=[0.07909074]]Network training:  40%|████      | 2/5 [00:07<00:07,  2.50s/epoch(s), Training loss(es)=[0.07810613]]Network training:  60%|██████    | 3/5 [00:07<00:05,  2.54s/epoch(s), Training loss(es)=[0.07810613]]Network training:  60%|██████    | 3/5 [00:10<00:05,  2.54s/epoch(s), Training loss(es)=[0.06851403]]Network training:  80%|████████  | 4/5 [00:10<00:02,  2.57s/epoch(s), Training loss(es)=[0.06851403]]Network training:  80%|████████  | 4/5 [00:12<00:02,  2.57s/epoch(s), Training loss(es)=[0.07878749]]Network training: 100%|██████████| 5/5 [00:12<00:00,  2.59s/epoch(s), Training loss(es)=[0.07878749]]Network training: 100%|██████████| 5/5 [00:12<00:00,  2.56s/epoch(s), Training loss(es)=[0.07878749]]
+####################################################################
+Starting training iteration 39.
+Average action selection time:  0.2102326738834381
+Rollout length:  200
+Rewards obtained: [174.97469469544933]
+Network training:   0%|          | 0/5 [00:00<?, ?epoch(s)/s]Network training:   0%|          | 0/5 [00:02<?, ?epoch(s)/s, Training loss(es)=[0.07245807]]Network training:  20%|██        | 1/5 [00:02<00:09,  2.47s/epoch(s), Training loss(es)=[0.07245807]]Network training:  20%|██        | 1/5 [00:04<00:09,  2.47s/epoch(s), Training loss(es)=[0.06991076]]Network training:  40%|████      | 2/5 [00:04<00:07,  2.48s/epoch(s), Training loss(es)=[0.06991076]]Network training:  40%|████      | 2/5 [00:07<00:07,  2.48s/epoch(s), Training loss(es)=[0.06591853]]Network training:  60%|██████    | 3/5 [00:07<00:04,  2.41s/epoch(s), Training loss(es)=[0.06591853]]Network training:  60%|██████    | 3/5 [00:09<00:04,  2.41s/epoch(s), Training loss(es)=[0.07112705]]Network training:  80%|████████  | 4/5 [00:09<00:02,  2.40s/epoch(s), Training loss(es)=[0.07112705]]Network training:  80%|████████  | 4/5 [00:11<00:02,  2.40s/epoch(s), Training loss(es)=[0.06751609]]Network training: 100%|██████████| 5/5 [00:11<00:00,  2.33s/epoch(s), Training loss(es)=[0.06751609]]Network training: 100%|██████████| 5/5 [00:11<00:00,  2.37s/epoch(s), Training loss(es)=[0.06751609]]
+####################################################################
+Starting training iteration 40.
+Average action selection time:  0.21097487211227417
+Rollout length:  200
+Rewards obtained: [173.96453006107726]
+Network training:   0%|          | 0/5 [00:00<?, ?epoch(s)/s]Network training:   0%|          | 0/5 [00:02<?, ?epoch(s)/s, Training loss(es)=[0.07003903]]Network training:  20%|██        | 1/5 [00:02<00:11,  2.88s/epoch(s), Training loss(es)=[0.07003903]]Network training:  20%|██        | 1/5 [00:04<00:11,  2.88s/epoch(s), Training loss(es)=[0.07137222]]Network training:  40%|████      | 2/5 [00:04<00:06,  2.12s/epoch(s), Training loss(es)=[0.07137222]]Network training:  40%|████      | 2/5 [00:07<00:06,  2.12s/epoch(s), Training loss(es)=[0.07133465]]Network training:  60%|██████    | 3/5 [00:07<00:04,  2.34s/epoch(s), Training loss(es)=[0.07133465]]Network training:  60%|██████    | 3/5 [00:09<00:04,  2.34s/epoch(s), Training loss(es)=[0.08017402]]Network training:  80%|████████  | 4/5 [00:09<00:02,  2.25s/epoch(s), Training loss(es)=[0.08017402]]Network training:  80%|████████  | 4/5 [00:11<00:02,  2.25s/epoch(s), Training loss(es)=[0.07265335]]Network training: 100%|██████████| 5/5 [00:11<00:00,  2.22s/epoch(s), Training loss(es)=[0.07265335]]Network training: 100%|██████████| 5/5 [00:11<00:00,  2.27s/epoch(s), Training loss(es)=[0.07265335]]
+####################################################################
+Starting training iteration 41.
+Average action selection time:  0.21570138335227967
+Rollout length:  200
+Rewards obtained: [150.1047713848482]
+Network training:   0%|          | 0/5 [00:00<?, ?epoch(s)/s]Network training:   0%|          | 0/5 [00:02<?, ?epoch(s)/s, Training loss(es)=[0.07073203]]Network training:  20%|██        | 1/5 [00:02<00:10,  2.67s/epoch(s), Training loss(es)=[0.07073203]]Network training:  20%|██        | 1/5 [00:04<00:10,  2.67s/epoch(s), Training loss(es)=[0.07123375]]Network training:  40%|████      | 2/5 [00:04<00:07,  2.42s/epoch(s), Training loss(es)=[0.07123375]]Network training:  40%|████      | 2/5 [00:06<00:07,  2.42s/epoch(s), Training loss(es)=[0.07131018]]Network training:  60%|██████    | 3/5 [00:06<00:04,  2.24s/epoch(s), Training loss(es)=[0.07131018]]Network training:  60%|██████    | 3/5 [00:08<00:04,  2.24s/epoch(s), Training loss(es)=[0.07120807]]Network training:  80%|████████  | 4/5 [00:08<00:02,  2.17s/epoch(s), Training loss(es)=[0.07120807]]Network training:  80%|████████  | 4/5 [00:11<00:02,  2.17s/epoch(s), Training loss(es)=[0.06861132]]Network training: 100%|██████████| 5/5 [00:11<00:00,  2.15s/epoch(s), Training loss(es)=[0.06861132]]Network training: 100%|██████████| 5/5 [00:11<00:00,  2.23s/epoch(s), Training loss(es)=[0.06861132]]
+####################################################################
+Starting training iteration 42.
+Average action selection time:  0.21871667504310607
+Rollout length:  200
+Rewards obtained: [168.78665737916174]
+Network training:   0%|          | 0/5 [00:00<?, ?epoch(s)/s]Network training:   0%|          | 0/5 [00:01<?, ?epoch(s)/s, Training loss(es)=[0.07859118]]Network training:  20%|██        | 1/5 [00:01<00:06,  1.55s/epoch(s), Training loss(es)=[0.07859118]]Network training:  20%|██        | 1/5 [00:03<00:06,  1.55s/epoch(s), Training loss(es)=[0.0691611]] Network training:  40%|████      | 2/5 [00:03<00:05,  1.79s/epoch(s), Training loss(es)=[0.0691611]]Network training:  40%|████      | 2/5 [00:06<00:05,  1.79s/epoch(s), Training loss(es)=[0.07454367]]Network training:  60%|██████    | 3/5 [00:06<00:04,  2.12s/epoch(s), Training loss(es)=[0.07454367]]Network training:  60%|██████    | 3/5 [00:08<00:04,  2.12s/epoch(s), Training loss(es)=[0.07041018]]Network training:  80%|████████  | 4/5 [00:08<00:02,  2.16s/epoch(s), Training loss(es)=[0.07041018]]Network training:  80%|████████  | 4/5 [00:10<00:02,  2.16s/epoch(s), Training loss(es)=[0.07512088]]Network training: 100%|██████████| 5/5 [00:10<00:00,  2.35s/epoch(s), Training loss(es)=[0.07512088]]Network training: 100%|██████████| 5/5 [00:10<00:00,  2.18s/epoch(s), Training loss(es)=[0.07512088]]
+####################################################################
+Starting training iteration 43.
+Average action selection time:  0.22097554326057434
+Rollout length:  200
+Rewards obtained: [156.9645184110089]
+Network training:   0%|          | 0/5 [00:00<?, ?epoch(s)/s]Network training:   0%|          | 0/5 [00:01<?, ?epoch(s)/s, Training loss(es)=[0.08018423]]Network training:  20%|██        | 1/5 [00:01<00:06,  1.65s/epoch(s), Training loss(es)=[0.08018423]]Network training:  20%|██        | 1/5 [00:03<00:06,  1.65s/epoch(s), Training loss(es)=[0.08548705]]Network training:  40%|████      | 2/5 [00:03<00:05,  1.72s/epoch(s), Training loss(es)=[0.08548705]]Network training:  40%|████      | 2/5 [00:05<00:05,  1.72s/epoch(s), Training loss(es)=[0.07948462]]Network training:  60%|██████    | 3/5 [00:05<00:04,  2.05s/epoch(s), Training loss(es)=[0.07948462]]Network training:  60%|██████    | 3/5 [00:08<00:04,  2.05s/epoch(s), Training loss(es)=[0.06817301]]Network training:  80%|████████  | 4/5 [00:08<00:02,  2.29s/epoch(s), Training loss(es)=[0.06817301]]Network training:  80%|████████  | 4/5 [00:11<00:02,  2.29s/epoch(s), Training loss(es)=[0.06991238]]Network training: 100%|██████████| 5/5 [00:11<00:00,  2.45s/epoch(s), Training loss(es)=[0.06991238]]Network training: 100%|██████████| 5/5 [00:11<00:00,  2.25s/epoch(s), Training loss(es)=[0.06991238]]
+####################################################################
+Starting training iteration 44.
+Average action selection time:  0.22775805592536927
+Rollout length:  200
+Rewards obtained: [171.10295688412526]
+Network training:   0%|          | 0/5 [00:00<?, ?epoch(s)/s]Network training:   0%|          | 0/5 [00:00<?, ?epoch(s)/s, Training loss(es)=[0.08299912]]Network training:  20%|██        | 1/5 [00:00<00:01,  2.16epoch(s)/s, Training loss(es)=[0.08299912]]Network training:  20%|██        | 1/5 [00:01<00:01,  2.16epoch(s)/s, Training loss(es)=[0.07840756]]Network training:  40%|████      | 2/5 [00:01<00:03,  1.09s/epoch(s), Training loss(es)=[0.07840756]]Network training:  40%|████      | 2/5 [00:04<00:03,  1.09s/epoch(s), Training loss(es)=[0.07316142]]Network training:  60%|██████    | 3/5 [00:04<00:03,  1.52s/epoch(s), Training loss(es)=[0.07316142]]Network training:  60%|██████    | 3/5 [00:06<00:03,  1.52s/epoch(s), Training loss(es)=[0.0741586]] Network training:  80%|████████  | 4/5 [00:06<00:02,  2.03s/epoch(s), Training loss(es)=[0.0741586]]Network training:  80%|████████  | 4/5 [00:09<00:02,  2.03s/epoch(s), Training loss(es)=[0.07253772]]Network training: 100%|██████████| 5/5 [00:09<00:00,  2.28s/epoch(s), Training loss(es)=[0.07253772]]Network training: 100%|██████████| 5/5 [00:09<00:00,  1.91s/epoch(s), Training loss(es)=[0.07253772]]
+####################################################################
+Starting training iteration 45.
+Average action selection time:  0.23072680354118347
+Rollout length:  200
+Rewards obtained: [161.2662087394318]
+Network training:   0%|          | 0/5 [00:00<?, ?epoch(s)/s]Network training:   0%|          | 0/5 [00:01<?, ?epoch(s)/s, Training loss(es)=[0.06348988]]Network training:  20%|██        | 1/5 [00:01<00:06,  1.54s/epoch(s), Training loss(es)=[0.06348988]]Network training:  20%|██        | 1/5 [00:03<00:06,  1.54s/epoch(s), Training loss(es)=[0.0653237]] Network training:  40%|████      | 2/5 [00:03<00:04,  1.52s/epoch(s), Training loss(es)=[0.0653237]]Network training:  40%|████      | 2/5 [00:05<00:04,  1.52s/epoch(s), Training loss(es)=[0.06657477]]Network training:  60%|██████    | 3/5 [00:05<00:04,  2.02s/epoch(s), Training loss(es)=[0.06657477]]Network training:  60%|██████    | 3/5 [00:07<00:04,  2.02s/epoch(s), Training loss(es)=[0.06699366]]Network training:  80%|████████  | 4/5 [00:07<00:01,  1.96s/epoch(s), Training loss(es)=[0.06699366]]Network training:  80%|████████  | 4/5 [00:10<00:01,  1.96s/epoch(s), Training loss(es)=[0.06517985]]Network training: 100%|██████████| 5/5 [00:10<00:00,  2.25s/epoch(s), Training loss(es)=[0.06517985]]Network training: 100%|██████████| 5/5 [00:10<00:00,  2.06s/epoch(s), Training loss(es)=[0.06517985]]
+####################################################################
+Starting training iteration 46.
+Average action selection time:  0.24654614090919494
+Rollout length:  200
+Rewards obtained: [162.3555241736718]
+Network training:   0%|          | 0/5 [00:00<?, ?epoch(s)/s]Network training:   0%|          | 0/5 [00:02<?, ?epoch(s)/s, Training loss(es)=[0.08482313]]Network training:  20%|██        | 1/5 [00:02<00:10,  2.66s/epoch(s), Training loss(es)=[0.08482313]]Network training:  20%|██        | 1/5 [00:05<00:10,  2.66s/epoch(s), Training loss(es)=[0.06669661]]Network training:  40%|████      | 2/5 [00:05<00:07,  2.61s/epoch(s), Training loss(es)=[0.06669661]]Network training:  40%|████      | 2/5 [00:07<00:07,  2.61s/epoch(s), Training loss(es)=[0.06950201]]Network training:  60%|██████    | 3/5 [00:07<00:05,  2.55s/epoch(s), Training loss(es)=[0.06950201]]Network training:  60%|██████    | 3/5 [00:10<00:05,  2.55s/epoch(s), Training loss(es)=[0.07150936]]Network training:  80%|████████  | 4/5 [00:10<00:02,  2.63s/epoch(s), Training loss(es)=[0.07150936]]Network training:  80%|████████  | 4/5 [00:13<00:02,  2.63s/epoch(s), Training loss(es)=[0.06866203]]Network training: 100%|██████████| 5/5 [00:13<00:00,  2.62s/epoch(s), Training loss(es)=[0.06866203]]Network training: 100%|██████████| 5/5 [00:13<00:00,  2.61s/epoch(s), Training loss(es)=[0.06866203]]
+####################################################################
+Starting training iteration 47.
+Average action selection time:  0.2964691472053528
+Rollout length:  200
+Rewards obtained: [163.67495224467228]
+Network training:   0%|          | 0/5 [00:00<?, ?epoch(s)/s]Network training:   0%|          | 0/5 [00:02<?, ?epoch(s)/s, Training loss(es)=[0.0700029]]Network training:  20%|██        | 1/5 [00:02<00:10,  2.51s/epoch(s), Training loss(es)=[0.0700029]]Network training:  20%|██        | 1/5 [00:05<00:10,  2.51s/epoch(s), Training loss(es)=[0.07367253]]Network training:  40%|████      | 2/5 [00:05<00:07,  2.50s/epoch(s), Training loss(es)=[0.07367253]]Network training:  40%|████      | 2/5 [00:07<00:07,  2.50s/epoch(s), Training loss(es)=[0.07262298]]Network training:  60%|██████    | 3/5 [00:07<00:04,  2.33s/epoch(s), Training loss(es)=[0.07262298]]Network training:  60%|██████    | 3/5 [00:09<00:04,  2.33s/epoch(s), Training loss(es)=[0.07030592]]Network training:  80%|████████  | 4/5 [00:09<00:02,  2.41s/epoch(s), Training loss(es)=[0.07030592]]Network training:  80%|████████  | 4/5 [00:12<00:02,  2.41s/epoch(s), Training loss(es)=[0.07105878]]Network training: 100%|██████████| 5/5 [00:12<00:00,  2.64s/epoch(s), Training loss(es)=[0.07105878]]Network training: 100%|██████████| 5/5 [00:12<00:00,  2.54s/epoch(s), Training loss(es)=[0.07105878]]
+####################################################################
+Starting training iteration 48.
+Average action selection time:  0.2958073711395264
+Rollout length:  200
+Rewards obtained: [173.429556510582]
+Network training:   0%|          | 0/5 [00:00<?, ?epoch(s)/s]Network training:   0%|          | 0/5 [00:03<?, ?epoch(s)/s, Training loss(es)=[0.09385493]]Network training:  20%|██        | 1/5 [00:03<00:14,  3.56s/epoch(s), Training loss(es)=[0.09385493]]Network training:  20%|██        | 1/5 [00:05<00:14,  3.56s/epoch(s), Training loss(es)=[0.08263043]]Network training:  40%|████      | 2/5 [00:05<00:08,  2.75s/epoch(s), Training loss(es)=[0.08263043]]Network training:  40%|████      | 2/5 [00:08<00:08,  2.75s/epoch(s), Training loss(es)=[0.0850093]] Network training:  60%|██████    | 3/5 [00:08<00:05,  2.58s/epoch(s), Training loss(es)=[0.0850093]]Network training:  60%|██████    | 3/5 [00:11<00:05,  2.58s/epoch(s), Training loss(es)=[0.07734536]]Network training:  80%|████████  | 4/5 [00:11<00:03,  3.00s/epoch(s), Training loss(es)=[0.07734536]]Network training:  80%|████████  | 4/5 [00:15<00:03,  3.00s/epoch(s), Training loss(es)=[0.08003969]]Network training: 100%|██████████| 5/5 [00:15<00:00,  3.29s/epoch(s), Training loss(es)=[0.08003969]]Network training: 100%|██████████| 5/5 [00:15<00:00,  3.12s/epoch(s), Training loss(es)=[0.08003969]]
+####################################################################
+Starting training iteration 49.
+Average action selection time:  0.29095200419425965
+Rollout length:  200
+Rewards obtained: [162.1501424027519]
+Network training:   0%|          | 0/5 [00:00<?, ?epoch(s)/s]Network training:   0%|          | 0/5 [00:03<?, ?epoch(s)/s, Training loss(es)=[0.07208118]]Network training:  20%|██        | 1/5 [00:03<00:14,  3.62s/epoch(s), Training loss(es)=[0.07208118]]Network training:  20%|██        | 1/5 [00:07<00:14,  3.62s/epoch(s), Training loss(es)=[0.06709233]]Network training:  40%|████      | 2/5 [00:07<00:10,  3.48s/epoch(s), Training loss(es)=[0.06709233]]Network training:  40%|████      | 2/5 [00:10<00:10,  3.48s/epoch(s), Training loss(es)=[0.07166597]]Network training:  60%|██████    | 3/5 [00:10<00:06,  3.48s/epoch(s), Training loss(es)=[0.07166597]]Network training:  60%|██████    | 3/5 [00:13<00:06,  3.48s/epoch(s), Training loss(es)=[0.06747536]]Network training:  80%|████████  | 4/5 [00:13<00:03,  3.14s/epoch(s), Training loss(es)=[0.06747536]]Network training:  80%|████████  | 4/5 [00:16<00:03,  3.14s/epoch(s), Training loss(es)=[0.07889058]]Network training: 100%|██████████| 5/5 [00:16<00:00,  3.26s/epoch(s), Training loss(es)=[0.07889058]]Network training: 100%|██████████| 5/5 [00:16<00:00,  3.32s/epoch(s), Training loss(es)=[0.07889058]]
+####################################################################
+Starting training iteration 50.
+Average action selection time:  0.29086881160736083
+Rollout length:  200
+Rewards obtained: [172.2703037427977]

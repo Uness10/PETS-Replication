@@ -1,0 +1,42 @@
+nohup: ignoring input
+start clean P seed0 Mon Dec 21 18:41:15 UTC 2026
+start clean DE seed0 Mon Dec 21 18:41:15 UTC 2026
+start clean D seed0 Mon Dec 21 18:41:15 UTC 2026
+done  clean DE seed0 in 2374 s
+start clean PE seed0 Mon Dec 21 19:20:50 UTC 2026
+done  clean D seed0 in 2498 s
+start clean D seed1 Mon Dec 21 19:22:53 UTC 2026
+done  clean P seed0 in 2696 s
+start clean P seed1 Mon Dec 21 19:26:11 UTC 2026
+done  clean D seed1 in 2472 s
+start clean DE seed1 Mon Dec 21 20:04:05 UTC 2026
+done  clean PE seed0 in 2791 s
+start clean PE seed1 Mon Dec 21 20:07:21 UTC 2026
+done  clean P seed1 in 2722 s
+start clean D seed2 Mon Dec 21 20:11:33 UTC 2026
+done  clean DE seed1 in 2438 s
+start clean P seed2 Mon Dec 21 20:44:43 UTC 2026
+done  clean D seed2 in 2556 s
+start clean DE seed2 Mon Dec 21 20:54:09 UTC 2026
+done  clean PE seed1 in 2896 s
+start clean PE seed2 Mon Dec 21 20:55:37 UTC 2026
+done  clean P seed2 in 3050 s
+start clean D seed3 Mon Dec 21 21:35:33 UTC 2026
+done  clean DE seed2 in 2727 s
+start clean P seed3 Mon Dec 21 21:39:36 UTC 2026
+done  clean PE seed2 in 3257 s
+start clean DE seed3 Mon Dec 21 21:49:54 UTC 2026
+done  clean D seed3 in 2500 s
+start clean PE seed3 Mon Dec 21 22:17:13 UTC 2026
+done  clean P seed3 in 2737 s
+start clean D seed4 Mon Dec 21 22:25:13 UTC 2026
+done  clean DE seed3 in 2433 s
+start clean P seed4 Mon Dec 21 22:30:27 UTC 2026
+done  clean PE seed3 in 2854 s
+start clean DE seed4 Mon Dec 21 23:04:47 UTC 2026
+done  clean D seed4 in 2467 s
+start clean PE seed4 Mon Dec 21 23:06:20 UTC 2026
+done  clean P seed4 in 2740 s
+done  clean DE seed4 in 2093 s
+done  clean PE seed4 in 2203 s
+block clean finished Mon Dec 21 23:43:03 UTC 2026

@@ -1,0 +1,25 @@
+# GPU image for RTX 20/30/40-series and newer cards (the authors' image uses CUDA 9,
+# which predates these GPUs). Based on NVIDIA's last TensorFlow 1 container
+# (TF 1.15.5, Python 3.8, CUDA 12.1; needs NVIDIA driver 530 or later).
+# NOT TESTED YET: if a step fails, use the CPU route in RUNBOOK.md and report the error.
+#
+# Build (from the handful-of-trials folder):
+#   docker build -f replication/Dockerfile.gpu -t pets-gpu .
+FROM nvcr.io/nvidia/tensorflow:23.03-tf1-py3
+
+RUN apt-get update && apt-get install -y --no-install-recommends \
+        wget unzip libglu1-mesa libxi-dev libxmu-dev libglu1-mesa-dev libgl1-mesa-glx \
+    && rm -rf /var/lib/apt/lists/*
+
+# MuJoCo Pro 1.31 + the free legacy activation key from Roboti LLC (valid until 2031-10-18).
+RUN mkdir -p /root/.mujoco && cd /root/.mujoco \
+    && wget -q https://www.roboti.us/download/mjpro131_linux.zip && unzip -q mjpro131_linux.zip && rm mjpro131_linux.zip \
+    && wget -q https://www.roboti.us/file/mjkey.txt -O /root/.mujoco/mjkey.txt
+ENV MUJOCO_PY_MJKEY_PATH=/root/.mujoco/mjkey.txt \
+    MUJOCO_PY_MJPRO_PATH=/root/.mujoco/mjpro131 \
+    LD_LIBRARY_PATH=/root/.mujoco/mjpro131/bin:${LD_LIBRARY_PATH}
+
+RUN pip install --no-cache-dir gym==0.9.4 mujoco-py==0.5.7 dotmap==1.2.20 tqdm gpflow==1.5.1 scipy
+
+WORKDIR /root/handful-of-trials
+CMD ["/bin/bash"]

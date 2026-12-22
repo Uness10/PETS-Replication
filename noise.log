@@ -1,0 +1,42 @@
+nohup: ignoring input
+start noise DE seed0 Mon Dec 21 23:48:05 UTC 2026
+start noise D seed0 Mon Dec 21 23:48:05 UTC 2026
+start noise P seed0 Mon Dec 21 23:48:05 UTC 2026
+done  noise DE seed0 in 2412 s
+start noise PE seed0 Tue Dec 22 00:28:17 UTC 2026
+done  noise D seed0 in 2541 s
+start noise D seed1 Tue Dec 22 00:30:26 UTC 2026
+done  noise P seed0 in 2641 s
+start noise P seed1 Tue Dec 22 00:32:06 UTC 2026
+done  noise D seed1 in 2482 s
+start noise DE seed1 Tue Dec 22 01:11:49 UTC 2026
+done  noise PE seed0 in 2777 s
+start noise PE seed1 Tue Dec 22 01:14:34 UTC 2026
+done  noise P seed1 in 2693 s
+start noise D seed2 Tue Dec 22 01:16:59 UTC 2026
+done  noise DE seed1 in 2420 s
+start noise P seed2 Tue Dec 22 01:52:09 UTC 2026
+done  noise D seed2 in 2534 s
+start noise DE seed2 Tue Dec 22 01:59:13 UTC 2026
+done  noise PE seed1 in 2925 s
+start noise PE seed2 Tue Dec 22 02:03:19 UTC 2026
+done  noise P seed2 in 3068 s
+start noise D seed3 Tue Dec 22 02:43:17 UTC 2026
+done  noise DE seed2 in 2754 s
+start noise P seed3 Tue Dec 22 02:45:07 UTC 2026
+done  noise PE seed2 in 3240 s
+start noise DE seed3 Tue Dec 22 02:57:19 UTC 2026
+done  noise D seed3 in 2477 s
+start noise PE seed3 Tue Dec 22 03:24:34 UTC 2026
+done  noise P seed3 in 2720 s
+start noise D seed4 Tue Dec 22 03:30:27 UTC 2026
+done  noise DE seed3 in 2416 s
+start noise P seed4 Tue Dec 22 03:37:35 UTC 2026
+done  noise D seed4 in 2472 s
+start noise DE seed4 Tue Dec 22 04:11:39 UTC 2026
+done  noise PE seed3 in 2829 s
+start noise PE seed4 Tue Dec 22 04:11:43 UTC 2026
+done  noise P seed4 in 2773 s
+done  noise DE seed4 in 2112 s
+done  noise PE seed4 in 2276 s
+block noise finished Tue Dec 22 04:49:39 UTC 2026
